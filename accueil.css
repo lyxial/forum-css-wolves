@@ -1,0 +1,118 @@
+/* Contraste de la navigation ModernBB. Charger après navigation.css. */
+#headerbar-top > .lotw-nav a { color: #e8ebe4; }
+#headerbar-top > .lotw-nav .lotw-brand,
+#headerbar-top > .lotw-nav a:hover,
+#headerbar-top > .lotw-nav a:focus-visible { color: #c5d3ae; }
+
+/* La description native est masquée sur les pages qui affichent cet accueil. */
+body:has(#lotw-accueil) #page-header .headerbar > .wrap:has(> #site-desc) {
+  display: none;
+}
+
+#lotw-accueil {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  background: #151817;
+  color: #e8ebe4;
+  font: 14px/1.5 Arial, sans-serif;
+  text-align: left;
+}
+#lotw-accueil * { box-sizing: border-box; }
+#lotw-accueil .lotw-hero { display: block; width: 100%; height: auto; }
+#lotw-accueil h2, #lotw-accueil h3, #lotw-accueil p,
+#lotw-accueil dl, #lotw-accueil dd { margin: 0; color: inherit; }
+#lotw-accueil h2 { font-size: 28px; line-height: 1.15; letter-spacing: -1px; }
+#lotw-accueil h3 { font-size: 19px; line-height: 1.2; margin-bottom: 8px; }
+#lotw-accueil small, #lotw-accueil dt {
+  display: block;
+  color: #a0ab9d;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+#lotw-accueil .lotw-status {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 16px;
+  background: #263026;
+}
+#lotw-accueil .lotw-status > div { padding-left: 12px; border-left: 1px solid #465346; }
+#lotw-accueil .lotw-status dd { font-weight: bold; }
+#lotw-accueil .lotw-intro { padding: 30px 24px; }
+#lotw-accueil .lotw-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+#lotw-accueil .lotw-card {
+  padding: 17px;
+  border: 1px solid #384239;
+  border-radius: 8px;
+  background: #202522;
+  overflow: hidden;
+}
+#lotw-accueil .lotw-context {
+  grid-column: span 2;
+  min-height: 200px;
+  scroll-margin-top: 120px;
+  background: #dce1d2;
+  color: #292e25;
+}
+#lotw-accueil .lotw-context h3 { margin: 15px 0; font-size: 35px; letter-spacing: -1px; }
+#lotw-accueil .lotw-context small { color: #52614a; }
+#lotw-accueil .lotw-context p { color: #4d5947; }
+#lotw-accueil .lotw-staff { margin: 0; padding: 0; list-style: none; }
+#lotw-accueil .lotw-staff li { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+#lotw-accueil .lotw-staff li > span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 5px;
+  background: #34463b;
+  color: #c5d3ae;
+}
+#lotw-accueil .lotw-predefs { grid-row: span 2; }
+#lotw-accueil .lotw-predefs details { border-top: 1px solid #384239; padding: 8px 0; }
+#lotw-accueil .lotw-predefs summary { color: #c5d3ae; cursor: pointer; }
+#lotw-accueil .lotw-predefs p { margin-top: 5px; }
+#lotw-accueil .lotw-event {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: 180px;
+  padding: 0;
+}
+#lotw-accueil .lotw-event img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#lotw-accueil .lotw-event > div { padding: 18px; }
+#lotw-accueil .lotw-stack { display: grid; gap: 10px; grid-column: span 2; }
+#lotw-accueil .lotw-vote { background: #c5d3ae; color: #293525; }
+#lotw-accueil .lotw-vote small { color: #405339; }
+#lotw-accueil .lotw-publish-when-linked:not(:has(a[href])) { display: none; }
+#lotw-accueil .lotw-quicklinks { display: flex; flex-wrap: wrap; gap: 6px; }
+#lotw-accueil .lotw-quicklinks a {
+  display: inline-block;
+  padding: 7px 10px;
+  border: 1px solid #3a493a;
+  border-radius: 5px;
+  background: #29342b;
+  color: #c5d3ae;
+}
+#lotw-accueil a:focus-visible, #lotw-accueil summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  #lotw-accueil .lotw-status, #lotw-accueil .lotw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #lotw-accueil .lotw-predefs { grid-row: auto; }
+}
+@media (max-width: 480px) {
+  #lotw-accueil .lotw-intro { padding: 20px 14px; }
+  #lotw-accueil .lotw-grid { display: flex; flex-direction: column; }
+  #lotw-accueil .lotw-event { grid-template-columns: 1fr; }
+  #lotw-accueil .lotw-event img { height: 150px; }
+}
