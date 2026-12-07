@@ -166,3 +166,49 @@ body:has(#lotw-accueil) #wrap {
   border-radius: 6px;
 }
 
+
+/* Sur l’index, garder le bandeau dans le flux même quand ModernBB ajoute is-sticky. */
+body:has(#lotw-accueil) #page-header .headerbar > #headerbar-top.lotw-enabled {
+  position: relative !important;
+  inset: auto;
+}
+#lotw-accueil .lotw-context h3 { border: 0; }
+#lotw-accueil .lotw-card .lotw-action {
+  display: inline-block;
+  margin-top: 12px;
+  color: #c5d3ae;
+  font-weight: bold;
+}
+#lotw-accueil .lotw-context .lotw-action { color: #405339; }
+#lotw-accueil .lotw-staff-avatar {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#lotw-accueil .lotw-stack { grid-column: 2; align-content: start; }
+#lotw-accueil .lotw-partners { grid-column: 3; }
+#lotw-accueil .lotw-vote .lotw-quicklinks a { background: #e2ebd5; border-color: #839573; color: #293525; }
+#lotw-accueil .lotw-slide-controls button { font: inherit; }
+#lotw-accueil .lotw-slide-controls button:focus-visible { outline: 2px solid #c5d3ae; }
+#lotw-accueil .lotw-back-top {
+  position: fixed;
+  z-index: 20;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: #e8ebe4;
+  background: #263026;
+  border: 1px solid #aebf98;
+  border-radius: 50%;
+  font-size: 22px;
+  text-decoration: none;
+}
+@media (max-width: 760px) {
+  #lotw-accueil .lotw-stack, #lotw-accueil .lotw-partners { grid-column: auto; }
+}
+
