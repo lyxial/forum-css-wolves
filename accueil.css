@@ -228,3 +228,19 @@ body:has(#lotw-accueil) #page-header .headerbar > #headerbar-top.lotw-enabled {
 #lotw-accueil .lotw-stack .lotw-quicklinks a { padding: 5px 8px; font-size: 12px; }
 #lotw-accueil .lotw-partner-grid a { display: block; border-radius: 6px; }
 #lotw-accueil .lotw-partner-grid a:hover img { border-color: #c5d3ae; }
+
+
+#lotw-accueil .lotw-vote .lotw-quicklinks { justify-content: center; gap: 8px; }
+#lotw-accueil .lotw-vote .lotw-quicklinks a {
+  display: grid;
+  place-items: center;
+  min-width: 40px;
+  min-height: 38px;
+  padding: 3px 6px;
+  font-size: 19px;
+  line-height: 1;
+}
+#lotw-accueil .lotw-stack > .lotw-card:not(.lotw-vote) .lotw-quicklinks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
