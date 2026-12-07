@@ -147,3 +147,90 @@ body:has(#lotw-accueil) #main-content > .forabg.lotw-with-photo li.header {
 body:has(#lotw-accueil) #main-content > .forabg ul.forums li.row.lotw-with-photo {
   background: linear-gradient(0deg, #202522 28%, #101911d9), var(--lotw-photo) center / cover;
 }
+
+/* Cartes V9 : couverture, informations, compteurs, dernier sujet. */
+body:has(#lotw-accueil) #main-content > .forabg.lotw-tiles li.header > dl {
+  grid-template-columns: minmax(0, 1fr);
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-tiles li.header dd:is(.topics, .posts, .lastpost) {
+  display: none;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.header :is(.table-title, h2) {
+  margin: 0;
+  color: #e8ebe4;
+  font: bold clamp(24px, 4vw, 36px)/1.1 Arial, sans-serif;
+  text-transform: none;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-cat-description {
+  display: block;
+  margin-top: 5px;
+  color: #c5d3ae;
+  font-size: 12px;
+}
+body:has(#lotw-accueil) #main-content > .forabg ul.forums li.row.lotw-with-photo {
+  background: #202522;
+}
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card > dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 0;
+  padding: 0;
+}
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dl > :is(.dterm, dt) {
+  grid-column: 1 / -1;
+  padding: 0 14px 10px;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-cover {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  min-height: 52px;
+  margin: 0 -14px 10px;
+  padding: 12px 14px;
+  background: #29342b;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-with-photo .lotw-forum-cover {
+  min-height: clamp(100px, 13vw, 150px);
+  background: linear-gradient(0deg, #101911e8, #10191120), var(--lotw-photo) center / cover;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-cover :is(.hierarchy, h3) { margin: 0; }
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-status {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  background: center / contain no-repeat;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-card dd:is(.topics, .posts) {
+  padding: 5px 14px 9px;
+  text-align: left;
+}
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.topics::after { content: " sujets"; }
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.posts::after { content: " messages"; }
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.lastpost {
+  grid-column: 1 / -1;
+  display: block;
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 1px solid var(--lotw-line);
+  background: #1b201c;
+}
+body:has(#lotw-accueil) #main-content > .forabg [hidden] { display: none !important; }
+@media (min-width: 761px) {
+  body:has(#lotw-accueil) #main-content > .forabg.lotw-tiles ul.forums:not([hidden]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+
+body:has(#lotw-accueil) #main-content > .forabg.hidden ul.forums { display: none; }
+body:has(#lotw-accueil) #main-content > .forabg .lotw-list-thumb {
+  float: none !important;
+  display: block;
+  width: min(100%, 150px);
+  height: 54px;
+  margin: 6px 0;
+  object-fit: cover;
+  border-radius: 4px;
+}
