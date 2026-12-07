@@ -212,3 +212,19 @@ body:has(#lotw-accueil) #page-header .headerbar > #headerbar-top.lotw-enabled {
   #lotw-accueil .lotw-stack, #lotw-accueil .lotw-partners { grid-column: auto; }
 }
 
+
+
+/* Sur ordinateur, les deux petits blocs et les partenaires partagent la dernière rangée. */
+@media (min-width: 761px) {
+  #lotw-accueil .lotw-grid > .lotw-context { grid-area: 1 / 1 / 2 / 3; }
+  #lotw-accueil .lotw-grid > .lotw-predefs { grid-area: 2 / 1 / 4 / 2; }
+  #lotw-accueil .lotw-grid > .lotw-event { grid-area: 2 / 2 / 3 / 4; }
+  #lotw-accueil .lotw-grid > .lotw-stack { grid-area: 3 / 2 / 4 / 3; }
+  #lotw-accueil .lotw-grid > .lotw-partners { grid-area: 3 / 3 / 4 / 4; }
+}
+
+#lotw-accueil .lotw-stack .lotw-card { padding: 12px 14px; }
+#lotw-accueil .lotw-stack h3 { margin-bottom: 6px; border-bottom: 0; font-size: 16px; }
+#lotw-accueil .lotw-stack .lotw-quicklinks a { padding: 5px 8px; font-size: 12px; }
+#lotw-accueil .lotw-partner-grid a { display: block; border-radius: 6px; }
+#lotw-accueil .lotw-partner-grid a:hover img { border-color: #c5d3ae; }
