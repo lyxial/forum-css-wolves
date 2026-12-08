@@ -1,0 +1,300 @@
+
+/* ==================================================
+   LANDS OF THE WOLVES
+   GENERATEUR DE TROUVAILLES
+================================================== */
+
+#lotw-generator {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #202521;
+    border: 1px solid #92AD8C;
+    border-radius: 8px;
+    font-family: Verdana, Arial, sans-serif;
+    color: #D5D9D2;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#lotw-generator * {
+    box-sizing: border-box;
+}
+
+
+/* TITRE */
+
+.lotw-gen-title {
+    font-size: 22px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #C5D3AE;
+}
+
+.lotw-gen-subtitle {
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #92AD8C;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #92AD8C;
+    margin-bottom: 20px;
+}
+
+
+/* COMMANDES */
+
+.lotw-gen-controls {
+    padding: 15px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.lotw-gen-label {
+    color: #C5D3AE;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#lotw-gen-count {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #202521;
+    border: 1px solid #465346;
+    border-radius: 5px;
+    color: #D5D9D2;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* BOUTONS */
+
+#lotw-generator button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #92AD8C;
+    border: 1px solid #92AD8C;
+    border-radius: 5px;
+    color: #202521;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#lotw-generator button:hover {
+    background: #C5D3AE;
+}
+
+#lotw-generator button.lotw-gen-secondary {
+    background: #292F29;
+    color: #92AD8C;
+    border: 1px solid #465346;
+    margin-top: 8px;
+}
+
+#lotw-generator button.lotw-gen-secondary:hover {
+    background: #343E34;
+}
+
+
+/* RESULTAT VIDE */
+
+.lotw-gen-empty {
+    padding: 35px 15px;
+    text-align: center;
+    font-style: italic;
+    color: #92999F;
+    background: #242A25;
+    border: 1px dashed #465346;
+    border-radius: 6px;
+}
+
+
+/* CARTES DES TROUVAILLES */
+
+.lotw-gen-result {
+    padding: 20px;
+    background: #292F29;
+    border: 1px solid var(--rarity, #92AD8C);
+    border-radius: 6px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.lotw-gen-result-number {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rarity, #92AD8C);
+    margin-bottom: 10px;
+}
+
+
+/* IMAGE FIXE : 64 X 64 PX */
+
+.lotw-gen-result-image {
+    width: 64px;
+    height: 64px;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.lotw-gen-result-image img {
+    display: block;
+    width: 64px !important;
+    height: 64px !important;
+    min-width: 64px;
+    min-height: 64px;
+    max-width: 64px !important;
+    max-height: 64px !important;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.lotw-gen-result-name {
+    font-size: 22px;
+    color: #C5D3AE;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.lotw-gen-result-type {
+    font-size: 11px;
+    color: var(--rarity, #92AD8C);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lotw-gen-result-effect {
+    padding: 12px;
+    margin: 15px 0;
+    border-top: 1px solid #465346;
+    border-bottom: 1px solid #465346;
+    color: #D5D9D2;
+}
+
+
+/* PROBABILITES */
+
+.lotw-gen-section-title {
+    color: #C5D3AE;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #465346;
+    margin: 25px 0 15px;
+}
+
+.lotw-gen-probability {
+    margin-bottom: 12px;
+}
+
+.lotw-gen-probability-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 11px;
+}
+
+.lotw-gen-bar {
+    height: 8px;
+    background: #343E34;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.lotw-gen-bar-fill {
+    height: 100%;
+    border-radius: 3px;
+}
+
+
+/* HISTORIQUE */
+
+#lotw-gen-history {
+    max-height: 220px;
+    overflow-y: auto;
+    padding-right: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #92AD8C #343E34;
+}
+
+.lotw-gen-history-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 6px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 5px;
+}
+
+.lotw-gen-history-row img {
+    width: 30px !important;
+    height: 30px !important;
+    max-width: 30px !important;
+    max-height: 30px !important;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.lotw-gen-history-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.lotw-gen-history-name {
+    color: #C5D3AE;
+    font-weight: bold;
+}
+
+.lotw-gen-history-date {
+    font-size: 9px;
+    color: #92999F;
+}
+
+
+/* MESSAGE DE CONFIRMATION */
+
+#lotw-gen-message {
+    min-height: 20px;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 10px;
+    color: #92AD8C;
+}
+
+
+/* PIED DE PAGE */
+
+.lotw-gen-footer {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #465346;
+    text-align: center;
+    color: #92AD8C;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
