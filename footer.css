@@ -105,3 +105,24 @@ body:has(#lotw-footer) #picture_legend,
 body:has(#lotw-footer) .statistics:has(.statistics-item) {
   display: none !important;
 }
+
+/* Liens Forumactif regroupés sous les crédits si le template les émet hors conteneur. */
+#lotw-footer .lotw-footer-legal:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 8px 0 0;
+  color: #aab5a7;
+  font-size: 11px;
+}
+#lotw-footer .lotw-footer-legal > strong { font-weight: normal; }
+#lotw-footer [hidden], body:has(#lotw-footer) .copyright-body a[hidden],
+body:has(#lotw-footer) > a[hidden], body:has(#lotw-footer) > strong a[hidden] {
+  display: none !important;
+}
+body:has(#lotw-footer) .copyright:has(.copyright-body):not(:has(a:not([hidden]))) {
+  display: none;
+}
+
