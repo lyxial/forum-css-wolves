@@ -481,7 +481,7 @@ body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.header .dterm 
 }
 body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.header .dterm > .lotw-cat-description {
   margin: 4px 0 0;
-  padding: 0;
+  padding: 0 0 0 2px;
   text-indent: 0;
   text-align: left;
   letter-spacing: 1.2px;
