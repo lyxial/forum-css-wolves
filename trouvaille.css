@@ -1,0 +1,249 @@
+
+/* =========================================
+   LOTW - UTILISATION DES TROUVAILLES
+========================================= */
+
+#lotw-use-generator {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #202521;
+    border: 1px solid #92AD8C;
+    border-radius: 8px;
+    font-family: Verdana, Arial, sans-serif;
+    color: #D5D9D2;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+#lotw-use-generator * {
+    box-sizing: border-box;
+}
+
+.lotw-use-header {
+    text-align: center;
+    border-bottom: 2px solid #92AD8C;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.lotw-use-title {
+    font-size: 22px;
+    color: #C5D3AE;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.lotw-use-subtitle {
+    font-size: 9px;
+    color: #92AD8C;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.lotw-use-controls {
+    padding: 15px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.lotw-use-label {
+    color: #C5D3AE;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#lotw-use-select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #202521;
+    border: 1px solid #465346;
+    border-radius: 5px;
+    color: #D5D9D2;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+#lotw-use-generator button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #92AD8C;
+    border: 1px solid #92AD8C;
+    border-radius: 5px;
+    color: #202521;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#lotw-use-generator button:hover {
+    background: #C5D3AE;
+}
+
+.lotw-use-empty {
+    padding: 35px 15px;
+    text-align: center;
+    font-style: italic;
+    color: #92999F;
+    background: #242A25;
+    border: 1px dashed #465346;
+    border-radius: 6px;
+}
+
+.lotw-use-result {
+    padding: 20px;
+    background: #292F29;
+    border: 1px solid var(--use-color, #92AD8C);
+    border-radius: 6px;
+    text-align: center;
+}
+
+.lotw-use-image {
+    width: 80px;
+    height: 80px;
+    padding: 8px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #202521;
+    border: 1px solid var(--use-color);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.lotw-use-image img {
+    display: block;
+    width: 62px !important;
+    height: 62px !important;
+    min-width: 62px !important;
+    min-height: 62px !important;
+    max-width: 62px !important;
+    max-height: 62px !important;
+    object-fit: contain;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+}
+
+.lotw-use-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #C5D3AE;
+}
+
+.lotw-use-type {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--use-color);
+}
+
+.lotw-use-effect {
+    margin: 15px 0;
+    padding: 15px;
+    background: #242A25;
+    border: 1px solid var(--use-color);
+    border-radius: 6px;
+    color: var(--use-color);
+}
+
+.lotw-use-effect-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.lotw-use-effect-value {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.lotw-use-effect-description {
+    font-size: 11px;
+    color: #D5D9D2;
+    margin-top: 5px;
+}
+
+.lotw-use-quantity {
+    color: #B38E86;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+#lotw-use-message {
+    min-height: 20px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 11px;
+    color: #92AD8C;
+}
+
+.lotw-use-section-title {
+    text-align: center;
+    color: #C5D3AE;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #465346;
+    padding-bottom: 10px;
+    margin: 20px 0 15px;
+}
+
+.lotw-use-effects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.lotw-use-effect-card {
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+    color: #92AD8C;
+}
+
+.lotw-use-effect-card.gold {
+    color: #C5B184;
+}
+
+.lotw-use-effect-card svg {
+    width: 25px !important;
+    height: 25px !important;
+}
+
+.lotw-use-card-label {
+    font-size: 11px;
+}
+
+.lotw-use-card-value {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.lotw-use-footer {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px solid #92AD8C;
+    text-align: center;
+    color: #92AD8C;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
