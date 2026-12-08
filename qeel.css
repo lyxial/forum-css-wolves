@@ -30,7 +30,7 @@
   border-radius: 8px;
   background: #202522;
 }
-#lotw-qeel .lotw-qeel-groups {
+#lotw-qeel .lotw-qeel-groups.lotw-qeel-groups-ready {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -88,7 +88,7 @@
 #lotw-qeel .lotw-qeel-card h3 { font-size: 27px; }
 #lotw-qeel .lotw-qeel-card dd { font-size: 28px; }
 #lotw-qeel .lotw-qeel-card { background: #202522; padding: 17px; }
-#lotw-qeel .lotw-qeel-groups {
+#lotw-qeel .lotw-qeel-groups.lotw-qeel-groups-ready {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 9px;
@@ -130,9 +130,11 @@
 #lotw-qeel .lotw-qeel-group-copy strong { font-size: 14px; }
 #lotw-qeel .lotw-qeel-group-count { font-size: 11px; color: #aab5a7; }
 @media (max-width: 760px) {
-  #lotw-qeel .lotw-qeel-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #lotw-qeel .lotw-qeel-groups.lotw-qeel-groups-ready { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 420px) {
-  #lotw-qeel .lotw-qeel-groups { grid-template-columns: 1fr; }
+  #lotw-qeel .lotw-qeel-groups.lotw-qeel-groups-ready { grid-template-columns: 1fr; }
 }
 
+
+#lotw-qeel .lotw-qeel-groups:not(.lotw-qeel-groups-ready) { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; font-size: 0; }
