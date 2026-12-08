@@ -1,0 +1,83 @@
+/* Qui est en ligne — Lands of the Wolves */
+#lotw-qeel {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 32px auto;
+  color: #e8ebe4;
+  text-align: left;
+  font: 14px/1.5 Arial, sans-serif;
+}
+#lotw-qeel * { box-sizing: border-box; }
+#lotw-qeel h2, #lotw-qeel h3 { margin: 0; color: inherit; border: 0; line-height: 1.15; }
+#lotw-qeel h2 { font-size: 28px; letter-spacing: -.8px; }
+#lotw-qeel h3 { margin: 5px 0 10px; font-size: 24px; letter-spacing: -.5px; }
+#lotw-qeel small, #lotw-qeel dt {
+  display: block;
+  color: #a0ab9d;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+#lotw-qeel a { color: #c5d3ae; }
+#lotw-qeel a:hover { color: #fff; text-decoration: underline; }
+#lotw-qeel a:focus-visible { outline: 2px solid #c5d3ae; outline-offset: 3px; }
+#lotw-qeel .lotw-qeel-heading { margin-bottom: 14px; }
+#lotw-qeel .lotw-qeel-heading a { color: inherit; }
+#lotw-qeel .lotw-qeel-panel {
+  padding: 17px;
+  border: 1px solid #384239;
+  border-radius: 8px;
+  background: #202522;
+}
+#lotw-qeel .lotw-qeel-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0 12px;
+  font-size: 0;
+}
+#lotw-qeel .lotw-qeel-groups a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid #53634e;
+  border-radius: 6px;
+  background: #29342b;
+  font-size: 13px;
+}
+#lotw-qeel .lotw-qeel-groups a::before {
+  content: "";
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cpath d='M8 36L24 30 35 17 38 3 48 13 59 3 60 20 73 35 70 53 65 61 70 78 42 67 29 52 13 48 5 41Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+#lotw-qeel .lotw-qeel-groups-section:not(:has(a)) { display: none; }
+#lotw-qeel .lotw-qeel-presence, #lotw-qeel .lotw-qeel-stats {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+#lotw-qeel .lotw-qeel-presence { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#lotw-qeel .lotw-qeel-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 10px; }
+#lotw-qeel .lotw-qeel-card {
+  min-width: 0;
+  padding: 14px;
+  color: #e8ebe4;
+  border: 1px solid #384239;
+  border-radius: 7px;
+  background: #19211b;
+  overflow-wrap: anywhere;
+}
+#lotw-qeel .lotw-qeel-card dd { margin: 3px 0 0; color: inherit; font-size: 19px; font-weight: bold; }
+#lotw-qeel .lotw-qeel-record, #lotw-qeel .lotw-qeel-birthdays { margin-top: 8px; color: #aab5a7; font-size: 11px; }
+@media (max-width: 620px) {
+  #lotw-qeel .lotw-qeel-presence { grid-template-columns: 1fr; }
+  #lotw-qeel .lotw-qeel-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #lotw-qeel .lotw-qeel-stats > :last-child { grid-column: 1 / -1; }
+}
