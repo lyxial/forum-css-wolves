@@ -516,3 +516,10 @@ body:has(#lotw-accueil) #main-content > .forabg .lotw-subforums a[href] {
   background: #29342b;
   font: normal 11px/1.5 Arial, sans-serif;
 }
+
+
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration .lotw-subforums a.gensmall[href] {
+  border: 1px solid #687860;
+  background: #303c30;
+  color: #d6e2cb;
+}
