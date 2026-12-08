@@ -481,8 +481,38 @@ body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.header .dterm 
 }
 body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.header .dterm > .lotw-cat-description {
   margin: 4px 0 0;
-  padding: 0 0 0 5px;
+  padding: 0 0 0 2px;
   text-indent: 0;
   text-align: left;
   letter-spacing: 1.2px;
+}
+
+
+/* Le titre, la description et les sous-forums occupent leurs propres lignes. */
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row .hierarchy {
+  display: block !important;
+  margin: 0 0 4px;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-description {
+  display: block;
+  line-height: 1.5;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-description:empty,
+body:has(#lotw-accueil) #main-content > .forabg .lotw-subforums:not(:has(a[href])) {
+  display: none;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-subforums {
+  display: block;
+  margin-top: 4px;
+  font-size: 0;
+  line-height: 0;
+}
+body:has(#lotw-accueil) #main-content > .forabg .lotw-subforums a[href] {
+  display: inline-block;
+  margin: 3px 5px 0 0;
+  padding: 3px 7px;
+  border: 1px solid #40513e;
+  border-radius: 4px;
+  background: #29342b;
+  font: normal 11px/1.5 Arial, sans-serif;
 }
