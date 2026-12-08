@@ -67,16 +67,37 @@ body.lotw-search #main-content .ls-footer{display:flex;flex-direction:column;ali
 body.lotw-search #main-content :is(.ls-empty,.ls-empty-native){background:var(--ls-bg);border:1px solid var(--ls-border);border-radius:6px;text-align:center;padding:35px;color:var(--ls-title)}
 @media(max-width:720px){body.lotw-search #main-content .ls-topic{grid-template-columns:35px minmax(0,1fr) 28px;gap:9px}body.lotw-search #main-content .ls-topic .ls-count{grid-row:2;grid-column:auto}body.lotw-search #main-content .ls-topic .ls-last{grid-column:2/4;grid-row:3}body.lotw-search #main-content .ls-topic .ls-direct{grid-column:3;grid-row:1}body.lotw-search #main-content .ls-topic .ls-location{grid-row:4}body.lotw-search #main-content .ls-post-top{grid-template-columns:35px minmax(0,1fr) 28px}body.lotw-search #main-content .ls-post-date{grid-column:2;grid-row:2}body.lotw-search #main-content .ls-post-top .ls-direct{grid-column:3;grid-row:1}body.lotw-search #main-content .ls-banner h1{font-size:19px;letter-spacing:2px}}
 
-/* LOTW - Recherche : alignement du dernier posteur */
+/* LOTW - Recherche V1.1 */
+
+/* Réduire la patte dans son cadre */
+body.lotw-search #main-content .ls-topic .ls-state {
+    background-size: 24px 24px !important;
+}
+
+body.lotw-search #main-content .ls-topic .ls-state svg {
+    width: 24px !important;
+    height: 24px !important;
+}
+
+/* Repositionner le dernier posteur */
 @media (min-width: 721px) {
+
+    body.lotw-search #main-content .ls-topic {
+        grid-template-columns:
+            40px minmax(0, 1fr) 65px 55px
+            max-content 30px !important;
+    }
+
     body.lotw-search #main-content .ls-topic .ls-last {
+        width: auto !important;
         justify-content: flex-end !important;
-        padding-right: 10px !important;
+        padding: 0 !important;
+        margin: 0 10px 0 0 !important;
     }
 
     body.lotw-search #main-content .ls-topic .ls-last-text {
-        width: max-content !important;
-        flex-shrink: 0 !important;
+        width: auto !important;
+        min-width: 0 !important;
         white-space: nowrap !important;
         text-align: left !important;
     }
