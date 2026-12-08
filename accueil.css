@@ -285,3 +285,14 @@ body:has(#lotw-global-banner) #lotw-accueil > :is(.lotw-hero, .lotw-status) { di
 @media (max-width: 760px) {
   #lotw-global-banner .lotw-status { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+
+/* Le menu reste visible sans sortir l’en-tête du flux. */
+body:has(#lotw-global-banner) #page-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+body:has(#lotw-global-banner) #page-header:has(#headerbar-top.w-toolbar) {
+  top: 42px;
+}
