@@ -82,3 +82,14 @@ body.lotw-pm .lpm-list-form .lpm-unread-label {display:flex!important;align-item
 body.lotw-pm .lpm-list-form .lpm-unread-dot {display:block!important;width:6px!important;height:6px!important;min-width:6px!important;border-radius:50%!important;background:#92AD8C!important;flex:none!important}
 body.lotw-pm .lpm-list-form .lpm-row > .lpm-go {grid-column:6!important;justify-self:end!important}
 @media(max-width:700px){body.lotw-pm .lpm-list-form ul.pmlist > li.row > .lpm-row {grid-template-columns:18px 30px 36px minmax(0,1fr) 24px!important;grid-template-rows:auto auto!important;gap:7px!important;padding:10px!important}body.lotw-pm .lpm-list-form .lpm-row > .lpm-date {grid-column:4/5!important;grid-row:2!important}body.lotw-pm .lpm-list-form .lpm-row > .lpm-go {grid-column:5!important;grid-row:1!important}body.lotw-pm .lpm-list-form .lpm-row .lpm-avatar {width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;max-width:36px!important;max-height:36px!important}body.lotw-pm .lpm-list-form .lpm-row > .lpm-state {width:30px!important;height:30px!important}body.lotw-pm .lpm-list-form .lpm-date-text {white-space:normal!important}}
+
+/* LOTW - Messagerie V1.3 : alignement de la date */
+@media (min-width: 701px) {
+    body.lotw-pm .lpm-list-form .lpm-row > .lpm-date {
+        width: max-content !important;
+        justify-self: end !important;
+        align-items: flex-start !important;
+        text-align: left !important;
+        margin-right: 10px !important;
+    }
+}
