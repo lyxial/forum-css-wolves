@@ -102,3 +102,10 @@ body.lotw-search #main-content .ls-topic .ls-state svg {
         text-align: left !important;
     }
 }
+
+/* LOTW - Recherche : taille de l'empreinte */
+body.lotw-search #main-content .ls-state {
+    background-size: 24px 24px !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
