@@ -126,3 +126,15 @@ body:has(#lotw-footer) .copyright:has(.copyright-body):not(:has(a:not([hidden]))
   display: none;
 }
 
+
+
+#lotw-footer .lotw-footer-legal:not([hidden]) {
+  box-sizing: border-box;
+  width: 100%;
+  justify-content: center;
+  column-gap: 18px;
+  row-gap: 8px;
+  padding: 6px 12px 12px;
+  text-align: center;
+}
+#lotw-footer .lotw-footer-legal > :is(a, strong, span) { margin: 0; padding: 0; }
