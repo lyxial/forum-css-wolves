@@ -98,3 +98,10 @@
 }
 
 #lotw-footer-admin:not([hidden])::before { content: " · "; }
+
+
+/* Masquer la légende native et la barre de statistiques ModernBB. */
+body:has(#lotw-footer) #picture_legend,
+body:has(#lotw-footer) .statistics:has(.statistics-item) {
+  display: none !important;
+}
