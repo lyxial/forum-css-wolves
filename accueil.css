@@ -296,3 +296,10 @@ body:has(#lotw-global-banner) #page-header {
 body:has(#lotw-global-banner) #page-header:has(#headerbar-top.w-toolbar) {
   top: 42px;
 }
+
+
+/* Le conteneur du menu sticky doit couvrir la hauteur réelle du forum. */
+body:has(#lotw-global-banner) {
+  height: auto !important;
+  min-height: 100vh;
+}
