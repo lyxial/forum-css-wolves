@@ -1,0 +1,370 @@
+
+/* =========================================
+   LOTW - GARDE-MANGER DES MEUTES
+========================================= */
+
+.lotw-pantry {
+    --pack-color: #92AD8C;
+    max-width: 650px;
+    margin: 20px auto;
+    background: #202521;
+    border: 1px solid var(--pack-color);
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: Verdana, Arial, sans-serif;
+    color: #D5D9D2;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.lotw-pantry * {
+    box-sizing: border-box;
+}
+
+
+/* COULEURS DES MEUTES */
+
+.lotw-pantry.horizon {
+    --pack-color: #8CAFC4;
+}
+
+.lotw-pantry.cendre {
+    --pack-color: #B38E86;
+}
+
+.lotw-pantry.equinoxe {
+    --pack-color: #C5B184;
+}
+
+
+/* BANNIERE */
+
+.lotw-pantry-banner {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.lotw-pantry-banner img {
+    display: block;
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+
+/* EN-TETE */
+
+.lotw-pantry-content {
+    padding: 20px;
+}
+
+.lotw-pantry-header {
+    text-align: center;
+    border-bottom: 2px solid #92AD8C;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.lotw-pantry-header svg {
+    display: block;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 auto 10px;
+    color: var(--pack-color);
+}
+
+.lotw-pantry-title {
+    font-size: 25px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #C5D3AE;
+}
+
+.lotw-pantry-pack {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--pack-color);
+    margin-top: 5px;
+}
+
+.lotw-pantry-quote {
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 10px;
+    color: #D5D9D2;
+}
+
+
+/* RESUME DES RESERVES */
+
+.lotw-pantry-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.lotw-pantry-stat {
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.lotw-pantry-stat-icon {
+    font-size: 25px;
+    height: 32px;
+    line-height: 32px;
+}
+
+.lotw-pantry-stat-value {
+    font-size: 25px;
+    font-weight: bold;
+    color: #C5D3AE;
+}
+
+.lotw-pantry-stat-label {
+    color: #92AD8C;
+    font-size: 10px;
+}
+
+
+/* CATEGORIES DE PROIES */
+
+.lotw-pantry-category {
+    margin-bottom: 20px;
+}
+
+.lotw-pantry-category-title {
+    padding: 12px;
+    background: #343E34;
+    border: 1px solid #465346;
+    border-radius: 6px 6px 0 0;
+    color: #C5D3AE;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lotw-pantry-list {
+    height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 5px;
+    background: #242A25;
+    border: 1px solid #465346;
+    border-top: 0;
+    border-radius: 0 0 6px 6px;
+    scrollbar-width: thin;
+    scrollbar-color: #92AD8C #343E34;
+}
+
+
+/* LIGNE D'UNE PROIE */
+
+.lotw-pantry-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 55px;
+    padding: 8px 10px;
+    margin-bottom: 5px;
+    border: 1px solid #465346;
+    border-radius: 5px;
+    background: #292F29;
+}
+
+.lotw-pantry-item:nth-child(even) {
+    background: #242A25;
+}
+
+.lotw-pantry-item:last-child {
+    margin-bottom: 0;
+}
+
+.lotw-pantry-emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: #202521;
+    border: 1px solid #465346;
+    border-radius: 5px;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.lotw-pantry-name {
+    flex: 1;
+    color: #C5D3AE;
+    font-weight: bold;
+}
+
+.lotw-pantry-quantity-label {
+    color: #92999F;
+    font-size: 10px;
+}
+
+.lotw-pantry-quantity {
+    width: 40px;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    color: #92AD8C;
+}
+
+
+/* DERNIERES CONTRIBUTIONS */
+
+.lotw-pantry-contributions-title {
+    color: #C5D3AE;
+    font-size: 16px;
+    padding: 15px 0 10px;
+    border-top: 1px solid #465346;
+    margin-top: 25px;
+}
+
+.lotw-pantry-contributions {
+    height: 200px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #92AD8C #343E34;
+}
+
+.lotw-pantry-contribution {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 6px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+}
+
+.lotw-pantry-contribution svg {
+    width: 20px !important;
+    height: 20px !important;
+    flex-shrink: 0;
+    color: #92AD8C;
+}
+
+.lotw-pantry-hunter {
+    flex: 1;
+    color: #C5D3AE;
+}
+
+.lotw-pantry-gain {
+    font-weight: bold;
+    color: #92AD8C;
+}
+
+.lotw-pantry-contribution-emoji {
+    font-size: 22px;
+}
+
+.lotw-pantry-empty {
+    padding: 25px 10px;
+    text-align: center;
+    background: #242A25;
+    border: 1px dashed #465346;
+    border-radius: 6px;
+    color: #92999F;
+    font-style: italic;
+}
+
+
+/* BARRES DE DEFILEMENT */
+
+.lotw-pantry-list::-webkit-scrollbar,
+.lotw-pantry-contributions::-webkit-scrollbar {
+    width: 6px;
+}
+
+.lotw-pantry-list::-webkit-scrollbar-track,
+.lotw-pantry-contributions::-webkit-scrollbar-track {
+    background: #343E34;
+}
+
+.lotw-pantry-list::-webkit-scrollbar-thumb,
+.lotw-pantry-contributions::-webkit-scrollbar-thumb {
+    background: #92AD8C;
+    border-radius: 4px;
+}
+
+
+/* PIED DE PAGE */
+
+.lotw-pantry-footer {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid #92AD8C;
+    text-align: center;
+    color: #92AD8C;
+}
+
+.lotw-pantry-footer svg {
+    display: block;
+    width: 25px !important;
+    height: 25px !important;
+    margin: 0 auto 8px;
+}
+
+.lotw-pantry-footer-quote {
+    font-style: italic;
+    font-size: 11px;
+    color: #C5D3AE;
+}
+
+.lotw-pantry-footer-name {
+    margin-top: 5px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 500px) {
+
+    .lotw-pantry-content {
+        padding: 12px;
+    }
+
+    .lotw-pantry-title {
+        font-size: 20px;
+    }
+
+    .lotw-pantry-stat-label {
+        font-size: 9px;
+    }
+
+    .lotw-pantry-quantity-label {
+        display: none;
+    }
+
+    .lotw-pantry-item {
+        gap: 8px;
+    }
+
+    .lotw-pantry-banner,
+    .lotw-pantry-banner img {
+        height: 150px !important;
+    }
+
+}
