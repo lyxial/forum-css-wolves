@@ -567,3 +567,23 @@ body.lotw-forum-page .lotw-forum-header {display:block!important; margin:24px 0 
 .lotw-forum-page .topic-actions{margin:12px 0!important;}
 .lotw-forum-page #picture_legend{display:flex;flex-wrap:wrap;gap:10px;color:#aab5a7;}
 @media(max-width:760px){.lotw-forum-page .lotw-topics-section li.row.lotw-topic-row>dl{grid-template-columns:32px minmax(0,1fr) 40px 40px;gap:7px;padding:9px!important;}.lotw-forum-page .lotw-topic-row dd.lastpost{grid-column:2/-1;border-top:1px solid #465346!important;padding-top:8px!important;}.lotw-forum-page .lotw-topic-state{width:30px;height:30px;}.lotw-forum-page .lotw-forum-header .page-title a{font-size:20px;}}
+
+
+/* V1.1 — corrections exclusivement sur les pages de forums */
+body.lotw-forum-page .lotw-forum-header h1.page-title::after {content:none!important;display:none!important;border:0!important;}
+body.lotw-forum-page .lotw-forum-header .page-title .lotw-title-line {display:block!important;flex:none;width:65px;height:2px;}
+body.lotw-forum-page .lotw-forum-header .sub-header-path a::before,
+body.lotw-forum-page .lotw-forum-header .sub-header-path a::after,
+body.lotw-forum-page .lotw-forum-header .sub-header-path span::before,
+body.lotw-forum-page .lotw-forum-header .sub-header-path span::after {content:none!important;display:none!important;}
+body.lotw-forum-page .lotw-forum-crumb-sep {color:#92ad8c;font-size:15px;line-height:1;}
+body.lotw-forum-page .lotw-forum-hide-action,
+body.lotw-forum-page .topic-actions .topic-actions-buttons :is(.btn-floating-left,#plus_menu,#addthis-toolbar) {display:none!important;}
+body.lotw-forum-page .topic-actions:not(.bottom):not(:has(.pagination a)):not(:has(.topic-actions-buttons a:not(.lotw-forum-hide-action):not([href="javascript:void(0)"]))) {min-height:0!important;padding:0!important;}
+body.lotw-forum-page .lotw-topic-row .lastpost-avatar {box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;position:relative!important;float:none!important;flex:0 0 38px!important;width:38px!important;height:38px!important;min-width:38px!important;max-width:38px!important;margin:0!important;padding:0!important;border:2px solid #e8ebe4!important;border-radius:50%!important;overflow:hidden!important;background:none!important;}
+body.lotw-forum-page .lotw-topic-row .lastpost-avatar a {display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;}
+body.lotw-forum-page .lotw-topic-row .lastpost-avatar img {display:block!important;position:static!important;float:none!important;box-sizing:border-box!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;object-fit:cover!important;object-position:center!important;transform:none!important;}
+body.lotw-forum-page .lotw-topic-row .lastpost-avatar::before,
+body.lotw-forum-page .lotw-topic-row .lastpost-avatar::after {content:none!important;display:none!important;}
+body.lotw-forum-page .lotw-special-topics {margin-bottom:28px!important;}
+body.lotw-forum-page .lotw-topic-section-label {color:#c5d3ae;}
