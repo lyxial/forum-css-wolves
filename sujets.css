@@ -587,3 +587,16 @@ body.lotw-forum-page .lotw-topic-row .lastpost-avatar::before,
 body.lotw-forum-page .lotw-topic-row .lastpost-avatar::after {content:none!important;display:none!important;}
 body.lotw-forum-page .lotw-special-topics {margin-bottom:28px!important;}
 body.lotw-forum-page .lotw-topic-section-label {color:#c5d3ae;}
+
+
+/* V1.2 — Libellés et pictogrammes des sujets spéciaux */
+body.lotw-forum-page .lotw-topic-section-label{display:inline-flex!important;align-items:center;gap:9px;}
+body.lotw-forum-page .lotw-topic-svg{display:inline-flex!important;align-items:center;justify-content:center;flex:none;line-height:1;}
+body.lotw-forum-page .lotw-topic-svg svg{display:block!important;width:20px!important;height:20px!important;fill:none!important;stroke:currentColor!important;}
+body.lotw-forum-page .lotw-topic-section-label .lotw-topic-svg{color:#92ad8c;}
+body.lotw-forum-page .lotw-special-topics .lotw-topic-section-label .lotw-topic-svg{color:#c5b184;}
+body.lotw-forum-page .lotw-topic-type{display:block!important;margin:0 0 4px!important;font:12px/1.3 Arial,sans-serif!important;letter-spacing:.3px;}
+body.lotw-forum-page .lotw-type-announcement,body.lotw-forum-page .lotw-type-global{color:#dc984d!important;}
+body.lotw-forum-page .lotw-type-sticky{color:#92ad8c!important;}
+body.lotw-forum-page .lotw-topic-state .lotw-topic-svg{color:inherit;}
+body.lotw-forum-page .lotw-topic-state:is(.lotw-type-announcement,.lotw-type-global,.lotw-type-sticky){border:1px solid #465346!important;}
