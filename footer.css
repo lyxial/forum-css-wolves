@@ -69,15 +69,16 @@
 }
 #lotw-footer .lotw-footer-partners {
   display: grid;
-  grid-template-columns: repeat(3, 50px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   justify-content: center;
   gap: 6px;
 }
 #lotw-footer .lotw-footer-partners a,
 #lotw-footer .lotw-footer-partners img {
   display: block;
-  width: 50px;
-  height: 50px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   border-radius: 6px;
 }
 #lotw-footer .lotw-footer-partners img { border: 1px solid #53634e; object-fit: cover; }
@@ -93,5 +94,7 @@
 @media (max-width: 700px) {
   #lotw-footer .lotw-footer-inner { padding: 20px 14px 12px; }
   #lotw-footer .lotw-footer-grid { grid-template-columns: 1fr; }
-  #lotw-footer .lotw-footer-partners { justify-content: start; }
+  #lotw-footer .lotw-footer-partners { max-width: 310px; }
 }
+
+#lotw-footer-admin:not([hidden])::before { content: " · "; }
