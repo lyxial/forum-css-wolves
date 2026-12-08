@@ -372,3 +372,76 @@ body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.lastpo
 }
 body:has(#lotw-accueil) #main-content > .forabg.hidden ul.forums { display: none; }
 
+
+/* Alignements de l’index et présentation de la section Administration. */
+#main-content > .lotw-index-heading {
+  margin: 30px auto 38px;
+  padding: 0;
+  color: #e8ebe4;
+}
+#main-content > .lotw-index-heading small {
+  display: block;
+  margin-bottom: 5px;
+  color: #a0ab9d;
+  font: normal 10px/1.4 Arial, sans-serif;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dl > :is(.dterm, dt):not(.lotw-forum-cover) > div {
+  margin-left: 0 !important;
+}
+
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration {
+  padding: 0;
+  border: 0;
+  background: #151817;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.header {
+  padding: 0 42px 8px 0;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.header > dl {
+  grid-template-columns: minmax(0, 1fr);
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.header :is(.topics, .posts, .lastpost) {
+  display: none;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration .table-title h2 {
+  margin: 0;
+  color: #e8ebe4;
+  font: bold 28px/1.1 Arial, sans-serif;
+  letter-spacing: -.5px;
+  text-transform: none;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration .table-title h2::after { content: "."; }
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration ul.forums { gap: 2px; }
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row > dl {
+  min-height: 100px;
+  background-position: 15px center !important;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row dl > :is(.dterm, dt) > div {
+  margin-left: 0 !important;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration .forumtitle {
+  font-weight: bold;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row dd:is(.topics, .posts) {
+  color: #e8ebe4;
+  font-size: 16px;
+  font-weight: bold;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row dd:is(.topics, .posts)::after {
+  display: block;
+  margin-top: 3px;
+  color: #aab5a7;
+  font-size: 9px;
+  font-weight: normal;
+  text-transform: uppercase;
+}
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row dd.topics::after { content: "Sujets"; }
+body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row dd.posts::after { content: "Messages"; }
+@media (max-width: 760px) {
+  body:has(#lotw-accueil) #main-content > .forabg.lotw-administration li.row > dl {
+    background-position: 15px 20px !important;
+  }
+}
+
