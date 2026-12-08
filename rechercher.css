@@ -72,7 +72,7 @@ body.lotw-search #main-content :is(.ls-empty,.ls-empty-native){background:var(--
 .lotw-search-result .lotw-topic-lastpost,
 .lotw-search-card .lotw-topic-lastpost {
   justify-content: flex-end;
-  padding-right: 18px;
+  padding-right: 58px;
 }
 
 .lotw-search-topic .lotw-topic-lastpost-infos,
