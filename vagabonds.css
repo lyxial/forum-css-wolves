@@ -1,0 +1,123 @@
+
+/* =========================================
+   LOTW - GARDE-MANGER DES VAGABONDS
+========================================= */
+
+.lotw-pantry.vagabonds {
+    --pack-color: #92AD8C;
+}
+
+
+/* COMPTEUR DES RESERVES */
+
+.lotw-vagabonds-total {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 110px;
+    margin-bottom: 25px;
+    background: #292F29;
+    border: 1px solid #465346;
+    border-radius: 6px;
+}
+
+.lotw-vagabonds-total svg {
+    width: 25px !important;
+    height: 25px !important;
+    color: #92AD8C;
+}
+
+
+/* RESERVE INDIVIDUELLE */
+
+.lotw-vagabond-reserve {
+    margin-bottom: 15px;
+    padding: 8px;
+    background: #242A25;
+    border: 1px solid #465346;
+    border-radius: 6px;
+}
+
+
+/* EN-TETE DU LOUP */
+
+.lotw-vagabond-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: #343E34;
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+.lotw-vagabond-header svg {
+    width: 22px !important;
+    height: 22px !important;
+    flex-shrink: 0;
+    color: #92AD8C;
+}
+
+.lotw-vagabond-name {
+    flex: 1;
+    font-size: 15px;
+    font-weight: bold;
+    color: #C5D3AE;
+}
+
+.lotw-vagabond-name a {
+    color: #C5D3AE !important;
+    text-decoration: none !important;
+}
+
+.lotw-vagabond-name a:hover {
+    color: #92AD8C !important;
+}
+
+.lotw-vagabond-count {
+    font-size: 12px;
+    font-weight: bold;
+    color: #92AD8C;
+    white-space: nowrap;
+}
+
+
+/* LISTE DES PROIES */
+
+.lotw-vagabond-list {
+    max-height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #92AD8C #343E34;
+}
+
+.lotw-vagabond-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.lotw-vagabond-list::-webkit-scrollbar-track {
+    background: #343E34;
+}
+
+.lotw-vagabond-list::-webkit-scrollbar-thumb {
+    background: #92AD8C;
+    border-radius: 4px;
+}
+
+
+/* VERSION MOBILE */
+
+@media screen and (max-width: 500px) {
+
+    .lotw-vagabond-name {
+        font-size: 12px;
+    }
+
+    .lotw-vagabond-count {
+        font-size: 10px;
+    }
+
+}
