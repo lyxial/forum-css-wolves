@@ -1,0 +1,97 @@
+/* Pied de page global — Lands of the Wolves */
+#lotw-footer {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 28px 0 0;
+  background: #151817;
+  color: #e8ebe4;
+  text-align: left;
+  font: 14px/1.5 Arial, sans-serif;
+}
+#lotw-footer * { box-sizing: border-box; }
+#lotw-footer .lotw-footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 24px 12px;
+}
+#lotw-footer h2, #lotw-footer h3, #lotw-footer p {
+  margin: 0;
+  border: 0;
+  color: inherit;
+}
+#lotw-footer h2 {
+  margin: 4px 0 16px;
+  font: bold 28px/1.2 Arial, sans-serif;
+  letter-spacing: -.8px;
+  text-transform: none;
+}
+#lotw-footer small, #lotw-footer .lotw-footer-card h3 {
+  color: #a0ab9d;
+  font: normal 10px/1.4 Arial, sans-serif;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+#lotw-footer .lotw-footer-card h3 { margin-bottom: 12px; }
+#lotw-footer .lotw-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+#lotw-footer .lotw-footer-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #384239;
+  border-radius: 8px;
+  background: #202522;
+}
+#lotw-footer a { color: #c5d3ae; text-decoration: none; }
+#lotw-footer a:hover { color: #fff; text-decoration: underline; }
+#lotw-footer a:focus-visible { outline: 2px solid #c5d3ae; outline-offset: 3px; }
+#lotw-footer .lotw-footer-member { display: flex; align-items: center; gap: 12px; }
+#lotw-footer .lotw-footer-name,
+#lotw-footer .lotw-footer-feature span { font-size: 17px; font-weight: bold; }
+#lotw-footer .lotw-footer-avatar {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border: 1px solid #53634e;
+  border-radius: 7px;
+}
+#lotw-footer .lotw-footer-feature { display: block; }
+#lotw-footer .lotw-footer-feature img {
+  display: block;
+  width: 100%;
+  height: 126px;
+  margin-bottom: 8px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+#lotw-footer .lotw-footer-partners {
+  display: grid;
+  grid-template-columns: repeat(3, 50px);
+  justify-content: center;
+  gap: 6px;
+}
+#lotw-footer .lotw-footer-partners a,
+#lotw-footer .lotw-footer-partners img {
+  display: block;
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+}
+#lotw-footer .lotw-footer-partners img { border: 1px solid #53634e; object-fit: cover; }
+#lotw-footer .lotw-footer-partners a:hover img { border-color: #c5d3ae; }
+#lotw-footer .lotw-footer-credit {
+  margin-top: 16px;
+  padding: 12px 0 0;
+  border-top: 1px solid #384239;
+  color: #aab5a7;
+  font-size: 11px;
+  text-align: center;
+}
+@media (max-width: 700px) {
+  #lotw-footer .lotw-footer-inner { padding: 20px 14px 12px; }
+  #lotw-footer .lotw-footer-grid { grid-template-columns: 1fr; }
+  #lotw-footer .lotw-footer-partners { justify-content: start; }
+}
