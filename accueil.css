@@ -244,3 +244,44 @@ body:has(#lotw-accueil) #page-header .headerbar > #headerbar-top.lotw-enabled {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+
+
+/* Bannière et état du monde sur toutes les pages. */
+body:has(#lotw-global-banner) #page-header .headerbar > .wrap:has(> #site-desc) { display: none; }
+body:has(#lotw-global-banner) #page-header .headerbar {
+  height: auto;
+  min-height: 0;
+  background: #151817;
+}
+body:has(#lotw-global-banner) #page-header .headerbar > #headerbar-top {
+  position: relative !important;
+  inset: auto;
+}
+body:has(#lotw-global-banner) #wrap { padding-top: 0; }
+body:has(#lotw-global-banner) #lotw-accueil > :is(.lotw-hero, .lotw-status) { display: none; }
+#lotw-global-banner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #151817;
+  color: #e8ebe4;
+  text-align: left;
+  font: 14px/1.5 Arial, sans-serif;
+}
+#lotw-global-banner .lotw-hero { display: block; width: 100%; height: auto; }
+#lotw-global-banner .lotw-status {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 16px;
+  background: #263026;
+}
+#lotw-global-banner .lotw-status > div { min-width: 0; padding-left: 12px; border-left: 1px solid #465346; }
+#lotw-global-banner dt { color: #a0ab9d; font-size: 10px; letter-spacing: 1.4px; text-transform: uppercase; }
+#lotw-global-banner dd { margin: 0; color: inherit; font-weight: bold; }
+@media (max-width: 760px) {
+  #lotw-global-banner .lotw-status { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
