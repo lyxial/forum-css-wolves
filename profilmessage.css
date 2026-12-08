@@ -102,3 +102,15 @@ body .lotw-v6-post .lotw-v6-side .lotw-v6-contact-card svg{width:18px!important;
 body .lotw-v6-post .lotw-v6-side .lotw-v6-unset{opacity:.55;cursor:default;}
 body .lotw-v6-post .lotw-v6-side .lotw-v6-contact-grid{width:100%!important;}
 body .lotw-v6-post .lotw-v6-side .lotw-v6-used{display:none!important;}
+
+/* V6.3 — finitions demandées */
+body .lotw-v6-header{margin-top:20px!important;}
+body .lotw-v6-header .sub-header-path{padding-top:10px!important;margin-bottom:14px!important;}
+body .lotw-v6-header .sub-header-path .lotw-v6-icon{width:21px!important;height:21px!important;color:#92AD8C!important;}
+body:has(.lotw-v6-header) .quick-nav-topics{display:none!important;}
+body .lotw-v6-top-actions .topic-actions-buttons{display:none!important;}
+body .lotw-v6-top-actions:not(:has(.pagination)){display:none!important;}
+body .lotw-v6-post .fa_like_div{display:none!important;}
+body .lotw-v6-post .lotw-v6-side .postprofile-contact.lotw-v6-used{display:none!important;}
+body .lotw-v6-quickreply input[type=submit],body .lotw-v6-quickreply button[type=submit],body .lotw-v6-quickreply input[name=preview],body .lotw-v6-quickreply input[name=post]{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:33px!important;padding:8px 13px!important;margin:4px!important;background:#343E34!important;border:1px solid #465346!important;border-radius:5px!important;color:#C5D3AE!important;font:11px/1.4 Verdana,Arial,sans-serif!important;box-shadow:none!important;text-transform:none!important;cursor:pointer!important;}
+body .lotw-v6-quickreply input[type=submit]:hover,body .lotw-v6-quickreply button[type=submit]:hover,body .lotw-v6-quickreply input[name=preview]:hover,body .lotw-v6-quickreply input[name=post]:hover{background:#465346!important;}
