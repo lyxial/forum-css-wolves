@@ -1,2 +1,121 @@
-.lotw-annonce{max-width:650px;margin:20px auto;background:#202521;color:#D5D9D2;border:1px solid #465346;border-radius:6px;overflow:hidden;font:12px/1.7 Verdana,sans-serif;text-align:left;box-sizing:border-box}
-.lotw-annonce *{box-sizing:border-box}.lotw-annonce svg{flex:none;display:inline-block;vertical-align:middle;max-width:none;max-height:none}.lotw-annonce .la-header{text-align:center;padding:30px 16px;background:linear-gradient(rgba(32,37,33,.88),rgba(32,37,33,.88)),url('https://zupimages.net/up/26/50/6f0h.png') center/cover;color:#92AD8C;border-bottom:1px solid #465346}.lotw-annonce .la-kicker,.lotw-annonce .la-brand{font-size:10px;text-transform:uppercase;letter-spacing:3px;margin:12px 0}.lotw-annonce .la-title{font-size:24px;line-height:1.4;color:#C5D3AE;text-transform:uppercase;letter-spacing:3px;overflow-wrap:anywhere}.lotw-annonce .la-rule{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0}.lotw-annonce .la-rule:before,.lotw-annonce .la-rule:after{content:'';width:45px;height:1px;background:#92AD8C}.lotw-annonce .la-body{padding:16px;display:grid;gap:16px}.lotw-annonce .la-section,.lotw-annonce .la-reward{background:#292F29;border:1px solid #465346;borde
+}
+
+body .lotw-annonce.lotw-annonce .la-red {
+  color: #C75C5C !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-form {
+  border: 1px solid #465346 !important;
+  border-radius: 5px !important;
+  background: #191D19 !important;
+  overflow: hidden !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-form-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  padding: 8px 10px !important;
+  background: #242A25 !important;
+  border-bottom: 1px solid #465346 !important;
+  text-transform: uppercase !important;
+  font-size: 10px !important;
+  letter-spacing: .7px !important;
+  color: #AAB5A7 !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-copy {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  background: #343E34 !important;
+  color: #C5D3AE !important;
+  border: 1px solid #465346 !important;
+  border-radius: 4px !important;
+  padding: 6px 9px !important;
+  font: 11px Verdana,sans-serif !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-copy:hover {
+  background: #465346 !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-code {
+  display: block !important;
+  margin: 0 !important;
+  padding: 12px !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  background: #191D19 !important;
+  color: #C5D3AE !important;
+  border: 0 !important;
+  font: 12px/1.8 Consolas,monospace !important;
+  text-align: left !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-note {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  color: #C5B184 !important;
+  padding: 4px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-footer {
+  text-align: center !important;
+  padding: 16px 0 4px !important;
+  border-top: 1px solid #465346 !important;
+  color: #92AD8C !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+  font-size: 10px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-footer svg {
+  margin-bottom: 6px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-footer small {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  margin-top: 5px !important;
+}
+
+@media (max-width:480px) {
+body .lotw-annonce.lotw-annonce .la-body {
+  padding: 10px !important;
+  gap: 12px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-title {
+  font-size: 20px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-reward {
+  flex-wrap: wrap !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-reward>b {
+  font-size: 20px !important;
+}
+
+body .lotw-annonce.lotw-annonce .la-content {
+  padding: 10px !important;
+}
+}
+
+/* Renforts spécifiques aux messages Forumactif. */
+body .lotw-annonce.lotw-annonce .la-heading > span {display:block!important; font:inherit!important; color:inherit!important; margin:0!important; padding:0!important;}
+body .lotw-annonce.lotw-annonce .la-status > div, body .lotw-annonce.lotw-annonce .la-reward > div {flex:1 1 auto!important; min-width:0!important;}
+body .lotw-annonce.lotw-annonce .la-status strong, body .lotw-annonce.lotw-annonce .la-reward strong {display:block!important; font-size:13px!important;}
+body .lotw-annonce.lotw-annonce .la-status > svg {padding:6px!important; width:36px!important; height:36px!important; background:#202521!important; border-radius:4px!important; color:inherit!important;}
+body .lotw-annonce.lotw-annonce .la-header > svg, body .lotw-annonce.lotw-annonce .la-footer > svg {display:block!important; margin:0 auto 6px!important; color:#92AD8C!important;}
+body .lotw-annonce.lotw-annonce .la-code, body .lotw-annonce.lotw-annonce .la-code * {background:#191D19!important; color:#C5D3AE!important; font:12px/1.8 Consolas,monospace!important; box-shadow:none!important; text-shadow:none!important;}
+body .lotw-annonce.lotw-annonce .la-code .la-line {display:block!important; white-space:pre-wrap!important; margin:0!important; padding:0!important;}
+body .lotw-annonce.lotw-annonce .la-code .la-field {display:inline!important; font-weight:normal!important;}
+body .lotw-annonce.lotw-annonce .la-form-head > span {color:#AAB5A7!important; font:inherit!important;}
+body .lotw-annonce.lotw-annonce .la-copy {flex:none!important; width:auto!important; height:auto!important; min-height:28px!important; text-transform:none!important; box-shadow:none!important;}
+body .lotw-annonce.lotw-annonce .la-note > span {color:#C5B184!important; font:inherit!important;}
