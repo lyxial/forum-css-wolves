@@ -1,0 +1,45 @@
+#lotw-pa-generator {max-width:650px;margin:20px auto;background:#202521;color:#d5d9d2;border:1px solid #465346;border-radius:6px;padding:24px;box-sizing:border-box;font:12px/1.6 Verdana,sans-serif; text-align:left;}
+#lotw-pa-generator * {box-sizing:border-box;}
+#lotw-pa-generator .lx-head {text-align:center;border-bottom:1px solid #465346;padding:8px 0 22px;margin-bottom:20px;}
+#lotw-pa-generator .lx-head h2 {font:normal 22px/1.4 Verdana,sans-serif;letter-spacing:2px;color:#c5d3ae;background:none;border:0;margin:10px 0;}
+#lotw-pa-generator .lx-head i {display:block;width:65px;height:2px;background:#92ad8c;margin:12px auto;}
+#lotw-pa-generator .lx-head small {letter-spacing:2px;color:#92ad8c;}
+#lotw-pa-generator .lx-emblem {font-size:38px;color:#c5b184;line-height:1;}
+#lotw-pa-generator .lx-fields,#lotw-pa-generator .lx-totals,#lotw-pa-generator .lx-bonuses {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+#lotw-pa-generator label {display:block;color:#c5d3ae;font-weight:normal;}
+#lotw-pa-generator input {width:100%;height:42px;background:#292f29;color:#d5d9d2;border:1px solid #465346;border-radius:4px;padding:10px;font:inherit;margin:5px 0;}
+#lotw-pa-generator h3 {color:#c5d3ae;font-size:13px;margin:22px 0 10px;background:none;border:0;}
+#lotw-pa-generator .lx-row {display:flex;align-items:center;gap:10px;background:#292f29;border:1px solid #465346;border-radius:4px;padding:10px;margin-bottom:8px;}
+#lotw-pa-generator svg {width:20px;height:20px;flex-shrink:0;vertical-align:middle;color:#92ad8c;}
+#lotw-pa-generator .lx-row .lx-name {flex:1;min-width:0;}
+#lotw-pa-generator .lx-name small {display:block;color:#92ad8c;}
+#lotw-pa-generator button {cursor:pointer;background:#343e34;color:#c5d3ae;border:1px solid #465346;border-radius:4px;font:inherit;padding:8px;}
+#lotw-pa-generator button:disabled {opacity:.4;cursor:default;}
+#lotw-pa-generator .lx-row button {width:32px;height:32px;flex-shrink:0;font-size:18px;padding:0;}
+#lotw-pa-generator .lx-qty {min-width:25px;text-align:center;}
+#lotw-pa-generator .lx-totals {grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 12px;border-top:1px solid #465346;padding-top:20px;}
+#lotw-pa-generator .lx-stat,#lotw-pa-generator .lx-progress {background:#292f29;border:1px solid #465346;border-radius:4px;padding:14px;text-align:center;}
+#lotw-pa-generator .lx-stat strong {display:block;font-size:22px;color:#d5d9d2;overflow-wrap:anywhere;}
+#lotw-pa-generator .lx-stat:nth-child(2) strong {color:#92ad8c;}
+#lotw-pa-generator .lx-stat:nth-child(3) strong {color:#c5b184;}
+#lotw-pa-generator .lx-stat small {color:#aab5a7;}
+#lotw-pa-generator .lx-progress.lx-up {border-color:#c5b184;}
+#lotw-pa-generator .lx-celebrate {color:#c5b184;font-weight:bold;font-size:16px;margin-bottom:10px;}
+#lotw-pa-generator .lx-level {display:flex;justify-content:space-between;gap:8px;color:#c5d3ae;}
+#lotw-pa-generator .lx-track {height:9px;border-radius:8px;background:#171a17;overflow:hidden;margin:12px 0;}
+#lotw-pa-generator .lx-fill {height:100%;background:#92ad8c;border-radius:8px;}
+#lotw-pa-generator .lx-up .lx-fill {background:#c5b184;}
+#lotw-pa-generator .lx-bonuses span {display:flex;align-items:center;justify-content:center;gap:8px;}
+#lotw-pa-generator .lx-actions button {display:block;width:100%;min-height:42px;margin-top:12px;}
+#lotw-pa-generator .lx-copy {background:#92ad8c;color:#171a17;font-weight:bold;}
+#lotw-pa-generator .lx-copy svg {color:inherit;}
+#lotw-pa-generator .lx-status {color:#aab5a7;text-align:center;min-height:20px;margin-top:8px;}
+#lotw-pa-generator .lx-note {color:#aab5a7;font-size:11px;margin:12px 0 0;}
+#lotw-pa-generator .lx-preview {margin:12px 0;}
+#lotw-pa-generator textarea {display:block;width:100%;min-height:100px;background:#171a17;color:#d5d9d2;border:1px solid #465346;padding:8px;font:11px monospace;}
+@media(max-width:480px){#lotw-pa-generator{padding:12px;}#lotw-pa-generator .lx-fields{grid-template-columns:1fr;}#lotw-pa-generator .lx-stat{padding:8px 3px;}#lotw-pa-generator .lx-stat strong{font-size:17px;}#lotw-pa-generator .lx-row{gap:6px;}}
+
+#lotw-pa-generator textarea {width:100%;min-height:90px;background:#292f29;color:#d5d9d2;border:1px solid #465346;padding:10px;font:inherit;}
+#lotw-pa-generator .pa-error{color:#dc984d;}
+#lotw-pa-generator .pa-note{color:#aab5a7;}
+.lotw-v6-custom-title,.lp-custom-title{color:#C5B184!important;font:italic 12px/1.5 Verdana,sans-serif!important;letter-spacing:1px;margin-top:8px;overflow-wrap:anywhere;}
