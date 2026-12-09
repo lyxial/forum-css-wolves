@@ -1,0 +1,34 @@
+#lotw-health-generator{--lh-bg:#202521;--lh-card:#292F29;--lh-border:#465346;--lh-green:#92AD8C;--lh-title:#C5D3AE;--lh-text:#D5D9D2;--lh-muted:#AAB5A7;--lh-red:#C75C5C;max-width:650px;margin:20px auto;padding:24px;background:var(--lh-bg);color:var(--lh-text);border:1px solid var(--lh-border);border-radius:6px;font:12px/1.7 Verdana,sans-serif;box-sizing:border-box;text-align:left}
+#lotw-health-generator *{box-sizing:border-box}
+#lotw-health-generator svg{width:20px;height:20px;flex-shrink:0;vertical-align:middle;display:inline-block}
+#lotw-health-generator .lh-head{text-align:center;border-bottom:1px solid var(--lh-border);padding:10px 0 22px;margin-bottom:20px}
+#lotw-health-generator .lh-head svg{width:34px;height:34px;color:var(--lh-green)}
+#lotw-health-generator .lh-title{font-size:21px;letter-spacing:2px;color:var(--lh-title);margin:10px 0}
+#lotw-health-generator .lh-line{height:2px;width:65px;background:var(--lh-green);margin:12px auto}
+#lotw-health-generator .lh-sub{font-size:10px;letter-spacing:2px;color:var(--lh-green)}
+#lotw-health-generator .lh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#lotw-health-generator .lh-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#lotw-health-generator label.lh-field{display:block;color:var(--lh-title);margin:14px 0 6px;font-weight:bold}
+#lotw-health-generator input:not([type=checkbox]),#lotw-health-generator textarea{display:block;width:100%;max-width:100%;margin:5px 0 0;padding:10px 12px;color:var(--lh-text);background:var(--lh-card);border:1px solid var(--lh-border);border-radius:4px;font:12px/1.6 Verdana,sans-serif;box-shadow:none;outline-offset:2px}
+#lotw-health-generator textarea{resize:vertical;min-height:80px}
+#lotw-health-generator button{cursor:pointer;font:12px Verdana,sans-serif;white-space:normal;text-transform:none;box-shadow:none;border-radius:4px}
+#lotw-health-generator .lh-mode{background:var(--lh-card);border:1px solid var(--lh-border);color:var(--lh-text);padding:12px 4px;display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0}
+#lotw-health-generator .lh-mode[aria-pressed=true]{background:#343E34;border-color:var(--mode-color);color:var(--mode-color)}
+#lotw-health-generator .lh-mode svg{width:25px;height:25px;color:var(--mode-color)}
+#lotw-health-generator .lh-mode small{color:var(--mode-color)}
+#lotw-health-generator .lh-stat{background:var(--lh-card);border:1px solid var(--lh-border);border-radius:4px;padding:12px 4px;text-align:center}
+#lotw-health-generator .lh-stat strong{display:block;font-size:23px;line-height:1.4}
+#lotw-health-generator small,#lotw-health-generator .lh-note{color:var(--lh-muted);font-size:11px}
+#lotw-health-generator .lh-results{border-top:1px solid var(--lh-border);margin-top:20px;padding-top:20px}
+#lotw-health-generator .lh-health{background:var(--lh-card);border:1px solid var(--lh-border);border-radius:4px;margin:12px 0;padding:14px}
+#lotw-health-generator .lh-health-label{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--lh-title);font-weight:bold}
+#lotw-health-generator .lh-track{height:12px;border-radius:12px;background:#171A17;overflow:hidden;margin:12px 0 4px}
+#lotw-health-generator .lh-fill{height:100%;border-radius:12px;transition:width .15s}
+#lotw-health-generator .lh-action{display:block;width:100%;min-height:42px;padding:10px;border:1px solid var(--lh-green);background:var(--lh-green);color:#171A17;font-weight:bold;margin:10px 0}
+#lotw-health-generator .lh-reset{background:var(--lh-card);border-color:var(--lh-border);color:var(--lh-title)}
+#lotw-health-generator button:disabled{opacity:.45;cursor:not-allowed}
+#lotw-health-generator [hidden]{display:none!important}
+#lotw-health-generator .lh-critical{color:var(--lh-red);margin-top:8px}
+#lotw-health-generator .lh-note{text-align:center;margin-top:8px}
+#lotw-health-generator .lh-status{min-height:1.7em;text-align:center;color:var(--lh-green)}
+@media(max-width:480px){#lotw-health-generator{padding:14px}#lotw-health-generator .lh-grid{grid-template-columns:1fr}#lotw-health-generator .lh-three{gap:5px}#lotw-health-generator .lh-title{font-size:17px}#lotw-health-generator .lh-stat strong{font-size:19px}}
