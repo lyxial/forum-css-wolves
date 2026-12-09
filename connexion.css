@@ -64,3 +64,12 @@
 #main-content :is(div,section):has(> .la-shell.la-login) > :not(.la-shell):not(script):not(style) {float:none!important;max-width:100%!important;}
 /* Un conteneur flex/grid plus haut peut également imposer une deuxième colonne. */
 #main-content :is(div,section):has(.la-shell.la-login):not(:has(> .la-shell.la-login)) {display:block!important;}
+
+/* V1.2 — fond des seuls ecrans connexion et inscription etape 2 */
+body.lotw-auth.la-clean-bg :is(#wrap,#page-body,#outer-wrapper,#wrapper,#container,#content-main,#main,#main-content),
+body.lotw-auth.la-clean-bg #main-content :is(div,section,article,td,main,form):has(.la-shell) {
+ background:transparent!important; background-color:transparent!important; background-image:none!important; border:0!important; box-shadow:none!important;
+}
+body.lotw-auth.la-clean-bg #main-content {background:#171A17!important;}
+body.lotw-auth #main-content .la-native-top-hidden {display:none!important;}
+body.lotw-auth #main-content .la-login .la-native input:is([name="username"],[type="password"]) {width:100%!important;max-width:100%!important;box-sizing:border-box!important;}
