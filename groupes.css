@@ -24,3 +24,8 @@ body.lotw-groups #main-content .lg-old-title,body.lotw-group-detail #main-conten
 body.lotw-groups #main-content .lg-native{background:#202521;border:1px solid #465346;border-radius:6px;padding:12px;margin:15px 0;color:#D5D9D2}#main-content .lg-native summary{cursor:pointer;color:#C5D3AE;font-size:12px}#main-content .lg-native[open] summary{margin-bottom:12px}
 body.lotw-group-detail #main-content .panel,body.lotw-group-detail #main-content .forumbg{background:#202521;border:1px solid #465346;border-radius:6px;padding:12px;margin-bottom:12px;color:#D5D9D2}body.lotw-group-detail #main-content table.table1{width:100%;color:#D5D9D2}body.lotw-group-detail #main-content table.table1 th{background:#343E34;color:#C5D3AE}body.lotw-group-detail #main-content table.table1 td{background:#292F29;border-color:#465346;padding:8px}body.lotw-group-detail #main-content table.table1 .row3 td{color:#C5D3AE;background:#343E34}body.lotw-group-detail #main-content .inputbox{background:#171A17;color:#D5D9D2;border:1px solid #465346}body.lotw-group-detail #main-content .button2{background:#343E34;color:#C5D3AE;border:1px solid #465346;border-radius:5px;min-height:34px}
 @media(max-width:900px){#main-content .lg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){#main-content .lg-grid{grid-template-columns:1fr}#main-content .lg-banner h1{font-size:20px!important}#main-content .lg-button-space{display:none}}
+
+/* Masquer le bloc natif des groupes */
+body.lotw-groups #main-content .lg-native {
+    display: none !important;
+}
