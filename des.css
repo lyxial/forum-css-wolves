@@ -1,0 +1,30 @@
+/* Lands of the Wolves — Résultats des dés V1.0 */
+.lotw-dice-render{max-width:650px;margin:18px auto!important;color:#D5D9D2;font:12px/1.65 Verdana,Arial,sans-serif;overflow-wrap:anywhere;}
+.lotw-dice-render *{box-sizing:border-box;}
+.lotw-dice-render svg{display:block!important;width:24px!important;height:24px!important;flex:none;fill:none!important;stroke:currentColor!important;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.lotw-dice-author{margin:0 0 8px!important;color:#AAB5A7;font-size:11px;text-align:center;}
+.lotw-dice-card{padding:20px!important;background:#202521;border:1px solid #465346;border-radius:8px;margin:0 0 12px!important;}
+.lotw-dice-head{text-align:center;border-bottom:1px solid #465346;padding-bottom:15px;margin-bottom:15px;color:#92AD8C;}
+.lotw-dice-head svg{width:32px!important;height:32px!important;margin:0 auto 8px;}
+.lotw-dice-head h3{margin:0 0 4px!important;padding:0!important;border:0!important;font-size:19px!important;line-height:1.35;color:#C5D3AE!important;text-transform:uppercase;letter-spacing:1.5px;}
+.lotw-dice-head small{font-size:9px;letter-spacing:2px;color:#92AD8C;}
+.lotw-dice-stats{display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;margin-bottom:15px;}
+.lotw-dice-stat{background:#292F29;border:1px solid #465346;border-radius:5px;text-align:center;padding:12px 6px;min-width:0;}
+.lotw-dice-stat strong{display:block;color:#C5D3AE;font-size:18px;font-weight:bold;line-height:1.3;}
+.lotw-dice-stat small{display:block;color:#AAB5A7;font-size:10px;margin-top:5px;}
+.lotw-dice-result{display:flex!important;align-items:center;gap:15px;padding:15px;border:1px solid var(--lotw-dice-accent);background:#292F29;border-radius:6px;}
+.lotw-dice-mark{width:66px;flex:none;text-align:center;color:var(--lotw-dice-accent);border-right:1px solid #465346;padding-right:12px;}
+.lotw-dice-mark svg{width:32px!important;height:32px!important;margin:0 auto 4px;}
+.lotw-dice-mark strong{font-size:24px;line-height:1.2;color:inherit;}
+.lotw-dice-desc{min-width:0;flex:1;}
+.lotw-dice-desc h4{font-size:16px!important;line-height:1.4;margin:0 0 5px!important;padding:0!important;border:0!important;color:var(--lotw-dice-accent)!important;}
+.lotw-dice-desc p{margin:0 0 4px!important;color:#D5D9D2;}
+.lotw-dice-desc b{color:var(--lotw-dice-accent);}
+.lotw-dice-base{display:block;color:#AAB5A7;font-size:10px;margin-bottom:4px;}
+.lotw-dice-note{font-size:11px;color:#AAB5A7;margin:12px 0 0!important;}
+.lotw-dice-foot{border-top:1px solid #465346;margin-top:16px;padding-top:12px;text-align:center;color:#92AD8C;font-size:10px;letter-spacing:1px;}
+.lotw-dice-foot svg{width:20px!important;height:20px!important;margin:0 auto 5px;}
+.lotw-dice-native{font-size:11px;color:#AAB5A7;padding:8px 10px;border:1px solid #465346;border-radius:5px;}
+.lotw-dice-native summary{cursor:pointer;color:#92AD8C;}
+.lotw-dice-native[open] summary{margin-bottom:8px;}
+@media(max-width:520px){.lotw-dice-card{padding:12px!important;}.lotw-dice-head h3{font-size:16px!important;}.lotw-dice-stat strong{font-size:14px;}.lotw-dice-stat small{font-size:9px;}.lotw-dice-result{gap:10px;padding:10px;}.lotw-dice-mark{width:45px;padding-right:8px;}.lotw-dice-mark svg{width:24px!important;height:24px!important;}.lotw-dice-desc h4{font-size:14px!important;}}
