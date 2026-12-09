@@ -41,3 +41,26 @@
 #main-content .la-footer span{font-size:23px}
 #main-content .la-shell :focus-visible{outline:2px solid #92AD8C;outline-offset:3px}
 @media(max-width:600px){#main-content .la-card{padding:15px}#main-content .la-banner h1{font-size:19px;letter-spacing:2px}}
+
+/* V1.1 — neutraliser uniquement les conteneurs natifs autour des formulaires concernés */
+#main-content :is(div,section,article,td):has(.la-shell.la-login),
+#main-content :is(div,section,article,td):has(.la-shell.la-register:has(.la-steps > div:nth-child(2).la-current)) {
+ background:transparent!important; background-image:none!important; border:0!important; box-shadow:none!important;
+}
+/* Connexion : la colonne native ne doit plus limiter le bandeau ni le formulaire */
+#main-content :is(div,section,article):has(.la-shell.la-login) {
+ width:100%!important; max-width:none!important; min-width:0!important; float:none!important;
+ flex: 0 0 100%!important; margin-inline:auto!important; box-sizing:border-box!important;
+ grid-column:1/-1!important;
+}
+#main-content .la-login {width:100%!important;max-width:none!important;float:none!important;margin-inline:auto!important;}
+#main-content .la-login .la-center {width:540px!important;max-width:100%!important;margin:20px auto!important;float:none!important;}
+#main-content .la-login .la-native {width:100%!important;max-width:none!important;float:none!important;}
+#main-content .la-login .la-native input:is([type=text],[type=password],[type=email]) {width:100%!important;max-width:none!important;}
+/* Les titres natifs du formulaire ne doivent pas reproduire le bandeau graphique */
+#main-content .la-register:has(.la-steps > div:nth-child(2).la-current) .la-native h1.page-title {display:none!important;}
+/* Conserver les autres méthodes de connexion natives, sans colonne latérale flottante */
+#main-content :is(div,section):has(> .la-shell.la-login) {display:block!important;}
+#main-content :is(div,section):has(> .la-shell.la-login) > :not(.la-shell):not(script):not(style) {float:none!important;max-width:100%!important;}
+/* Un conteneur flex/grid plus haut peut également imposer une deuxième colonne. */
+#main-content :is(div,section):has(.la-shell.la-login):not(:has(> .la-shell.la-login)) {display:block!important;}
