@@ -1,0 +1,43 @@
+/* LOTW Authentification V1 — scope strict */
+#main-content .la-shell{color:#D5D9D2;font:12px/1.65 Verdana,sans-serif;margin:12px 0 25px;box-sizing:border-box}
+#main-content .la-shell *{box-sizing:border-box}
+#main-content .la-crumb{display:flex;align-items:center;gap:9px;margin:0 0 12px;color:#AAB5A7}
+#main-content .la-crumb svg{width:21px;height:21px;color:#92AD8C}
+#main-content .la-shell a{color:#C5D3AE}
+#main-content .la-banner{height:135px;position:relative;isolation:isolate;overflow:hidden;background:#292F29;border:1px solid #465346;border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+#main-content .la-banner:before{content:'';position:absolute;inset:0;background:url('https://zupimages.net/up/26/50/6f0h.png') center/cover no-repeat;opacity:.08;z-index:-1}
+#main-content .la-banner h1{font:400 24px/1.2 Verdana,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#C5D3AE;margin:0;padding:0;border:0;background:none;text-align:center}
+#main-content .la-banner i{width:65px;height:2px;background:#92AD8C}
+#main-content .la-banner small,#main-content .la-footer small{font-size:9px;letter-spacing:2px;color:#92AD8C}
+#main-content .la-center{width:540px;max-width:100%;margin:20px auto}
+#main-content .la-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+#main-content .la-tabs a,#main-content .la-switch a{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #465346;background:#292F29;border-radius:5px;text-decoration:none;padding:12px;color:#C5D3AE}
+#main-content .la-tabs a{flex-direction:column}
+#main-content .la-tabs a[aria-current]{background:#92AD8C;color:#171A17}
+#main-content .la-card{padding:24px;background:#202521;border:1px solid #465346;border-radius:6px}
+#main-content .la-intro{text-align:center;border-bottom:1px solid #465346;padding-bottom:18px;margin-bottom:18px}
+#main-content .la-icon{width:65px;height:65px;border:1px solid #465346;border-radius:50%;background:#292F29;display:grid;place-items:center;color:#92AD8C;margin:0 auto 12px}
+#main-content .la-icon svg{width:32px;height:32px}
+#main-content .la-intro h2{color:#C5D3AE;font-size:19px;margin:0 0 8px;border:0;background:none}
+#main-content .la-intro p,#main-content .la-switch p{color:#AAB5A7;margin:0}
+#main-content .la-native .panel,#main-content .la-native .inner,#main-content .la-native fieldset,#main-content .la-native .content{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 12px!important;color:#D5D9D2!important;min-width:0}
+#main-content .la-native dl{display:block!important;float:none!important;margin:0 0 14px!important;padding:0!important;width:100%!important}
+#main-content .la-native dt,#main-content .la-native dd{float:none!important;width:auto!important;margin:0 0 6px!important;padding:0!important;color:#D5D9D2!important}
+#main-content .la-native label{color:#C5D3AE!important}
+#main-content .la-native input:is([type=text],[type=email],[type=password]),#main-content .la-native textarea,#main-content .la-native select{background:#292F29!important;border:1px solid #465346!important;color:#D5D9D2!important;border-radius:4px!important;min-height:42px;width:100%!important;max-width:100%;padding:9px 12px!important;font:inherit!important}
+#main-content .la-native input:is([type=checkbox],[type=radio]){accent-color:#92AD8C;vertical-align:middle}
+#main-content .la-native input[type=submit],#main-content .la-native button[type=submit]{background:#92AD8C!important;color:#171A17!important;border:1px solid #92AD8C!important;border-radius:4px!important;padding:10px 15px!important;min-height:42px;max-width:100%;width:100%;white-space:normal;font:inherit!important;cursor:pointer}
+#main-content .la-native input[type=reset]{background:#292F29!important;color:#C5D3AE!important;border:1px solid #465346!important;border-radius:4px!important;min-height:42px;padding:8px 15px!important;margin-top:8px;width:100%}
+#main-content .la-native .corners-top,#main-content .la-native .corners-bottom{display:none!important}
+#main-content .la-native h1.page-title{font-size:16px!important;color:#C5D3AE!important;background:none!important;border:0!important;padding:0!important;margin:0 0 10px!important}
+#main-content .la-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin:0 0 20px;color:#AAB5A7}
+#main-content .la-steps>div{display:flex;flex-direction:column;align-items:center;gap:6px}
+#main-content .la-steps b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#343E34;color:#C5D3AE}
+#main-content .la-steps .la-current b{background:#92AD8C;color:#171A17}
+#main-content .la-terms{max-height:300px;overflow:auto;background:#292F29;border:1px solid #465346;border-radius:4px;padding:14px;margin-bottom:16px;overflow-wrap:anywhere}
+#main-content .la-switch{border-top:1px solid #465346;margin-top:18px;padding-top:16px;text-align:center;display:grid;gap:10px}
+#main-content .la-switch svg{width:19px;height:19px}
+#main-content .la-footer{border-top:1px solid #465346;text-align:center;padding:18px;display:grid;gap:5px;color:#92AD8C}
+#main-content .la-footer span{font-size:23px}
+#main-content .la-shell :focus-visible{outline:2px solid #92AD8C;outline-offset:3px}
+@media(max-width:600px){#main-content .la-card{padding:15px}#main-content .la-banner h1{font-size:19px;letter-spacing:2px}}
