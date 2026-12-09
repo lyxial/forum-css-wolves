@@ -1,0 +1,42 @@
+/* LANDs OF THE WOLVES — Mobile V1.0
+   Charger après les feuilles existantes. Bureau inchangé. */
+.lotw-mobile-toggle { display:none; }
+@media (max-width:760px) {
+  html { -webkit-text-size-adjust:100%; }
+  #headerbar-top.lotw-enabled .lotw-nav {
+    box-sizing:border-box!important; width:100%!important; max-width:100%!important;
+    min-width:0!important; display:flex!important; flex-wrap:wrap!important;
+    align-items:center!important; gap:8px!important; padding:10px 12px!important;
+  }
+  #headerbar-top .lotw-nav > .lotw-brand { flex:1 1 0!important; min-width:0!important; font-size:14px!important; line-height:1.4!important; white-space:normal!important; }
+  #headerbar-top .lotw-nav > a:not(.lotw-brand) { font-size:14px!important; padding:10px!important; min-height:40px!important; box-sizing:border-box!important; }
+  #headerbar-top .lotw-nav.lotw-mobile-ready > .lotw-mobile-toggle { display:inline-flex!important; align-items:center; justify-content:center; width:42px; height:42px; flex:none; background:#292F29; border:1px solid #465346; border-radius:6px; color:#C5D3AE; cursor:pointer; order:-2; }
+  #headerbar-top .lotw-nav.lotw-mobile-ready > .lotw-brand { order:-1; }
+  #headerbar-top .lotw-nav.lotw-mobile-ready > details { order:0; flex:none!important; position:relative; }
+  #headerbar-top .lotw-nav.lotw-mobile-ready > a:not(.lotw-brand) { display:none!important; }
+  #headerbar-top .lotw-nav.lotw-mobile-ready.lotw-mobile-open > a:not(.lotw-brand) { display:flex!important; align-items:center; flex:1 0 100%!important; width:100%!important; order:2; background:#202521; border:1px solid #465346; border-radius:5px; }
+  #headerbar-top .lotw-nav .lotw-account-links { max-width:calc(100vw - 32px); }
+  #headerbar-top .lotw-nav .lotw-account-links a { font-size:14px!important; min-height:40px; }
+  .lotw-status { min-width:0!important; }
+  #lotw-accueil { width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; }
+  #lotw-accueil a { overflow-wrap:anywhere; }
+  body:has(#lotw-accueil) #main-content > .forabg .forumtitle { font-size:16px!important; line-height:1.35!important; }
+  body:has(#lotw-accueil) #main-content > .forabg .lotw-forum-description { font-size:14px!important; line-height:1.55!important; }
+  body:has(#lotw-accueil) #main-content > .forabg .lotw-subforums a[href] { font-size:12px!important; line-height:1.4!important; padding:6px 8px!important; max-width:100%; box-sizing:border-box; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row dd:is(.topics,.posts) { font-size:16px!important; line-height:1.35!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row dd:is(.topics,.posts)::after { font-size:10px!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card > dl { height:auto!important; min-height:0!important; grid-template-columns:80px 90px minmax(0,1fr)!important; grid-template-rows:auto auto auto auto!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dl > .lotw-forum-cover { min-height:48px!important; }
+  body:has(#lotw-accueil) #main-content > .forabg.lotw-territory li.row.lotw-forum-card dl > .lotw-forum-cover { min-height:125px!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dl > :is(.dterm,dt):not(.lotw-forum-cover) { min-height:0!important; padding:10px 12px!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.lastpost { min-height:0!important; padding:8px 12px!important; }
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.lastpost:empty,
+  body:has(#lotw-accueil) #main-content > .forabg li.row.lotw-forum-card dd.lastpost.lotw-mobile-empty { display:none!important; }
+  .lotw-mobile-footer, .lotw-mobile-footer-chain, #page-footer { box-sizing:border-box!important; width:100%!important; max-width:100%!important; min-width:0!important; margin-left:auto!important; margin-right:auto!important; float:none!important; flex:1 1 100%!important; grid-column:1/-1!important; }
+  .lotw-mobile-footer-chain { align-self:stretch!important; }
+  .lotw-mobile-footer-grid { display:grid!important; grid-template-columns:minmax(0,1fr)!important; gap:10px!important; width:100%!important; max-width:100%!important; min-width:0!important; }
+  .lotw-mobile-footer-grid > * { box-sizing:border-box!important; width:100%!important; min-width:0!important; max-width:100%!important; }
+  .lotw-mobile-footer img { max-width:100%!important; }
+  .lotw-mobile-footer h2 { font-size:21px!important; }
+  #page-footer .linklist { white-space:normal!important; overflow-wrap:anywhere; }
+}
