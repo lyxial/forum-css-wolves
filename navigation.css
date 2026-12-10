@@ -141,3 +141,12 @@
     flex-basis: 100%;
   }
 }
+
+
+/* Masquer les liens inutiles du menu profil */
+.lotw-account-links a[href*="/calendar"],
+.lotw-account-links a[href*="/images"],
+.lotw-account-links a[href*="/activity"],
+.lotw-account-links a[href*="/faq"] {
+  display: none !important;
+}
