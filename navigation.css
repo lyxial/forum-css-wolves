@@ -348,3 +348,28 @@
 
 }
 
+/* Centrage du menu Liens utiles */
+#headerbar-top .lotw-nav .lotw-useful[open] > .lotw-useful-panel {
+  position: fixed !important;
+  top: 72px !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  width: 750px;
+  max-width: calc(100vw - 32px);
+  max-height: 80vh;
+  box-sizing: border-box;
+  overflow-y: auto;
+  z-index: 100001 !important;
+}
+
+/* Conservation de la version mobile */
+@media (max-width: 760px) {
+  #headerbar-top .lotw-nav .lotw-useful[open] > .lotw-useful-panel {
+    position: static !important;
+    transform: none !important;
+    width: 100%;
+    max-width: 100%;
+    max-height: 55vh;
+  }
+}
