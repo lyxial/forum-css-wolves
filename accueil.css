@@ -499,7 +499,10 @@ body:has(#lotw-global-banner) {
 }
 
 
-/* LOTW — Bouton Switcheroo */
+
+
+
+/* LOTW — Bouton d'association Switcheroo */
 
 .lotw-switcheroo-row .switcheroo__squircle--button {
   position: relative !important;
@@ -512,16 +515,45 @@ body:has(#lotw-global-banner) {
   border-radius: 50% !important;
   border: 1px solid #465346 !important;
   background: #242A25 !important;
-  font-size: 0 !important;
   color: #C5D3AE !important;
+  font-size: 0 !important;
   cursor: pointer;
 }
 
+/* Centrer le signe + dans le cercle */
+
 .lotw-switcheroo-row .switcheroo__squircle--button::after {
-  content: "+";
+  content: "+" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   font: 24px/1 Arial, sans-serif !important;
-  color: #C5D3AE;
+  color: #C5D3AE !important;
+  transform: none !important;
+  pointer-events: none;
 }
+
+/* Infobulle masquée par défaut */
+
+.lotw-switcheroo-row .switcheroo__popper {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+  width: max-content !important;
+  font-size: 11px !important;
+}
+
+/* Afficher l'infobulle uniquement au survol */
+
+.lotw-switcheroo-row .switcheroo__squircle:hover .switcheroo__popper {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Effet de survol */
 
 .lotw-switcheroo-row .switcheroo__squircle--button:hover {
   background: #465346 !important;
