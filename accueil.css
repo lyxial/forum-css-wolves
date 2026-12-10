@@ -303,3 +303,146 @@ body:has(#lotw-global-banner) {
   height: auto !important;
   min-height: 100vh;
 }
+
+
+
+
+/* =========================================
+   LOTW — SWITCHEROO HORIZONTAL
+   ========================================= */
+
+.lotw-switcheroo-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px;
+  width: 100%;
+  overflow: visible !important;
+}
+
+.lotw-switcheroo-row > h2 {
+  flex: 1 1 auto;
+  margin: 0 !important;
+}
+
+/* Conteneur Switcheroo */
+
+.lotw-switcheroo-row .switcheroo {
+  position: relative !important;
+  inset: auto !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  z-index: 20 !important;
+  overflow: visible !important;
+}
+
+/* Alignement horizontal des comptes */
+
+.lotw-switcheroo-row .switcheroo__squircles {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-wrap: wrap;
+  gap: 10px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Avatars */
+
+.lotw-switcheroo-row .switcheroo__squircle {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50%;
+  background: #242A25 !important;
+  border: 1px solid #465346;
+  transition: border-color .2s, border-radius .2s;
+}
+
+.lotw-switcheroo-row .switcheroo__avatar img {
+  display: block;
+  width: 34px !important;
+  height: 34px !important;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle:hover {
+  border-color: #C5D3AE !important;
+  border-radius: 8px;
+}
+
+/* Compte actuellement utilisé */
+
+.lotw-switcheroo-row .switcheroo__squircle.active {
+  border: 2px solid #92AD8C !important;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle.active:before {
+  display: none !important;
+}
+
+/* Bouton ajouter un compte */
+
+.lotw-switcheroo-row .switcheroo__squircle--button {
+  background: #242A25 !important;
+  color: #C5D3AE !important;
+  font-size: 19px !important;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle--button:hover {
+  background: #465346 !important;
+  color: #FFFFFF !important;
+}
+
+/* Supprimer la séparation et le logo */
+
+.lotw-switcheroo-row .switcheroo__divider,
+.lotw-switcheroo-row .switcheroo__logo {
+  display: none !important;
+}
+
+/* Infobulles des personnages */
+
+.lotw-switcheroo-row .switcheroo__popper {
+  background: #242A25 !important;
+  color: #C5D3AE !important;
+  border: 1px solid #465346;
+  border-radius: 5px;
+  font-size: 11px !important;
+  z-index: 100 !important;
+}
+
+/* Version mobile */
+
+@media (max-width: 760px) {
+
+  .lotw-switcheroo-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .lotw-switcheroo-row > h2 {
+    flex-basis: 100%;
+  }
+
+  .lotw-switcheroo-row .switcheroo__squircles {
+    justify-content: flex-start;
+  }
+
+  .lotw-switcheroo-row .switcheroo__squircle {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .lotw-switcheroo-row .switcheroo__avatar img {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+}
