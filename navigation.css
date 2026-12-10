@@ -71,3 +71,36 @@
   #headerbar-top > .lotw-nav { gap: 4px 16px; padding: 10px 16px; }
   .lotw-nav .lotw-brand { flex-basis: 100%; }
 }
+
+
+/* Navigation au-dessus de la bannière */
+#page-header {
+    position: relative;
+    z-index: 1000 !important;
+    overflow: visible !important;
+}
+
+#headerbar-top {
+    position: relative;
+    z-index: 1001 !important;
+    overflow: visible !important;
+}
+
+#headerbar-top .lotw-nav {
+    overflow: visible !important;
+}
+
+#headerbar-top .lotw-nav details {
+    position: relative;
+    z-index: 1002 !important;
+}
+
+#headerbar-top .lotw-account-links {
+    z-index: 1003 !important;
+}
+
+/* Bannière en arrière-plan du menu */
+#lotw-global-banner {
+    position: relative;
+    z-index: 1 !important;
+}
