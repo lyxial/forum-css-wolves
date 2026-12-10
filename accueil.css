@@ -497,3 +497,33 @@ body:has(#lotw-global-banner) {
   right: auto !important;
   transform: translateX(-50%) !important;
 }
+
+
+/* LOTW — Bouton Switcheroo */
+
+.lotw-switcheroo-row .switcheroo__squircle--button {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  border-radius: 50% !important;
+  border: 1px solid #465346 !important;
+  background: #242A25 !important;
+  font-size: 0 !important;
+  color: #C5D3AE !important;
+  cursor: pointer;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle--button::after {
+  content: "+";
+  font: 24px/1 Arial, sans-serif !important;
+  color: #C5D3AE;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle--button:hover {
+  background: #465346 !important;
+  border-color: #92AD8C !important;
+}
