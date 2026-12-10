@@ -157,18 +157,68 @@
   display: none !important;
 }
 
-/* Barre de navigation fixe pendant le défilement */
-#headerbar-top.lotw-enabled {
+/* Navigation fixe en haut de la page */
+#headerbar-top#headerbar-top.lotw-enabled {
   position: fixed !important;
-  top: 0 !important;
-  left: 0;
-  right: 0;
-  width: 100%;
+  inset: 0 0 auto 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
   z-index: 99999 !important;
   overflow: visible !important;
 }
 
-/* Réserver l'espace occupé par la navigation */
-#page-header {
-  padding-top: 72px;
+
+/* Menu déroulant — Liens utiles */
+.lotw-nav .lotw-useful summary {
+  list-style: none;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.lotw-nav .lotw-useful summary::-webkit-details-marker {
+  display: none;
+}
+
+.lotw-nav .lotw-useful summary::after {
+  content: "▾";
+  color: #c5d3ae;
+  font-size: 11px;
+}
+
+.lotw-nav .lotw-useful[open] summary {
+  color: #c5d3ae;
+}
+
+.lotw-nav .lotw-useful .lotw-account-links {
+  min-width: 180px;
+  padding: 8px 12px;
+}
+
+.lotw-nav .lotw-useful .lotw-account-links a {
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.lotw-nav .lotw-useful .lotw-account-links a:hover {
+  background: #303a31;
+  color: #c5d3ae;
+}
+
+/* Adaptation mobile */
+@media (max-width: 760px) {
+  #headerbar-top .lotw-nav.lotw-mobile-ready
+  > details.lotw-useful {
+    display: none;
+  }
+
+  #headerbar-top .lotw-nav.lotw-mobile-open
+  > details.lotw-useful {
+    display: block;
+    flex: 1 0 100% !important;
+    order: 2;
+  }
+
+  .lotw-nav .lotw-useful .lotw-account-links {
+    position: static;
+  }
 }
