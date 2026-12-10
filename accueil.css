@@ -618,3 +618,145 @@ body .switcheroo__form-button {
   border-radius: 5px !important;
   cursor: pointer !important;
 }
+
+
+
+
+
+/* =========================================
+   LOTW — SWITCHEROO : FINITIONS GRAPHIQUES
+   ========================================= */
+
+/* Supprimer le carré blanc au survol */
+
+body #switcheroo .switcheroo__squircle:hover,
+body #switcheroo .switcheroo__squircle--button:hover {
+  background: #343E34 !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+body #switcheroo .switcheroo__squircle--button {
+  background: #242A25 !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+
+/* Fond derrière la fenêtre de connexion */
+
+body .monomer-overlay {
+  background: rgba(10, 14, 11, .75) !important;
+  backdrop-filter: blur(3px);
+}
+
+/* Fenêtre de connexion */
+
+body .monomer-modal {
+  background: #202521 !important;
+  border: 1px solid #465346 !important;
+  border-radius: 8px !important;
+  padding: 20px !important;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, .45) !important;
+  color: #E0E5DC !important;
+  box-sizing: border-box;
+  max-width: 420px;
+}
+
+/* Supprimer le fond blanc du formulaire */
+
+body .monomer-modal .switcheroo__form {
+  background: #191D19 !important;
+  border: 1px solid #384239 !important;
+  border-radius: 6px !important;
+  padding: 30px !important;
+  box-shadow: none !important;
+}
+
+/* Intitulés des champs */
+
+body .monomer-modal .switcheroo__form-label {
+  color: #C5D3AE !important;
+  font: bold 11px/1.5 Verdana, sans-serif !important;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+/* Champs de connexion */
+
+body .monomer-modal .switcheroo__form-input {
+  background: #242A25 !important;
+  color: #E0E5DC !important;
+  border: 1px solid #465346 !important;
+  border-radius: 5px !important;
+  padding: 10px 12px !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+  box-sizing: border-box;
+  width: 100%;
+  color-scheme: dark;
+}
+
+body .monomer-modal .switcheroo__form-input:focus {
+  border-color: #92AD8C !important;
+  outline: 1px solid #92AD8C !important;
+}
+
+/* Supprimer le fond clair du remplissage automatique */
+
+body .monomer-modal input:-webkit-autofill,
+body .monomer-modal input:-webkit-autofill:hover,
+body .monomer-modal input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #242A25 inset !important;
+  -webkit-text-fill-color: #E0E5DC !important;
+  caret-color: #E0E5DC !important;
+}
+
+/* Bouton de connexion */
+
+body .monomer-modal .switcheroo__form-button {
+  background: #465346 !important;
+  color: #C5D3AE !important;
+  border: 1px solid #64755F !important;
+  border-radius: 5px !important;
+  padding: 10px 18px !important;
+  font: bold 11px Verdana, sans-serif !important;
+  letter-spacing: 1px;
+  box-shadow: none !important;
+  cursor: pointer;
+}
+
+body .monomer-modal .switcheroo__form-button:hover {
+  background: #64755F !important;
+  color: #FFFFFF !important;
+}
+
+/* Croix de fermeture */
+
+body .monomer-modal .monomer-close {
+  background: #343E34 !important;
+  color: #C5D3AE !important;
+  border: 1px solid #64755F !important;
+  border-radius: 50% !important;
+  width: 28px !important;
+  height: 28px !important;
+  box-shadow: none !important;
+}
+
+body .monomer-modal .monomer-close:hover {
+  background: #465346 !important;
+  color: #FFFFFF !important;
+}
+
+/* Adaptation mobile */
+
+@media (max-width: 480px) {
+  body .monomer-modal {
+    width: calc(100% - 32px) !important;
+    padding: 12px !important;
+  }
+
+  body .monomer-modal .switcheroo__form {
+    padding: 20px !important;
+  }
+}
