@@ -150,3 +150,9 @@
 .lotw-account-links a[href*="/faq"] {
   display: none !important;
 }
+
+
+/* Masquer uniquement le lien Forum */
+#headerbar-top > .lotw-nav > a:nth-child(3) {
+  display: none !important;
+}
