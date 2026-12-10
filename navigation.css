@@ -136,3 +136,18 @@
     position: relative;
     z-index: 1 !important;
 }
+
+
+
+/* Menu du profil devant la bannière */
+#page-header {
+    z-index: 1000 !important;
+}
+
+#headerbar-top.lotw-enabled {
+    z-index: 1001 !important;
+}
+
+#headerbar-top .lotw-nav .lotw-account-links {
+    z-index: 9999 !important;
+}
