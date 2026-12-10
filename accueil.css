@@ -584,3 +584,37 @@ body:has(#lotw-global-banner) {
 .lotw-switcheroo-row .switcheroo__popper::after {
   display: none !important;
 }
+
+
+
+/* LOTW — Fenêtre de connexion Switcheroo */
+
+body .monomer-overlay {
+  z-index: 999998 !important;
+}
+
+body .monomer-modal {
+  z-index: 999999 !important;
+  background: #202521 !important;
+  color: #E0E5DC !important;
+  border: 1px solid #465346 !important;
+  border-radius: 8px !important;
+}
+
+body .switcheroo__form-label {
+  color: #C5D3AE !important;
+}
+
+body .switcheroo__form-input {
+  background: #191D19 !important;
+  color: #E0E5DC !important;
+  border: 1px solid #465346 !important;
+  border-radius: 5px !important;
+}
+
+body .switcheroo__form-button {
+  background: #465346 !important;
+  color: #C5D3AE !important;
+  border-radius: 5px !important;
+  cursor: pointer !important;
+}
