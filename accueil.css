@@ -446,3 +446,54 @@ body:has(#lotw-global-banner) {
   }
 
 }
+
+
+
+/* LOTW — Forcer l'affichage du Switcheroo */
+
+.lotw-switcheroo-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  gap: 20px;
+  overflow: visible !important;
+}
+
+.lotw-switcheroo-row #switcheroo,
+.lotw-switcheroo-row .switcheroo {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  inset: auto !important;
+  transform: none !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  overflow: visible !important;
+  flex-shrink: 0 !important;
+}
+
+.lotw-switcheroo-row .switcheroo__squircles {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.lotw-switcheroo-row .switcheroo__squircle {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+}
+
+.lotw-switcheroo-row .switcheroo__popper {
+  top: calc(100% + 10px) !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+}
