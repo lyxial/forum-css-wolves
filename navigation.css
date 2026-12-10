@@ -373,3 +373,175 @@
     max-height: 55vh;
   }
 }
+
+
+
+
+
+/* =========================================
+   LOTW — ICÔNES DES LIENS UTILES
+   ========================================= */
+
+.lotw-nav .lotw-useful-section a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.lotw-nav .lotw-useful-section a::before {
+  content: "";
+  display: block;
+  width: 15px;
+  height: 15px;
+  flex: 0 0 15px;
+  background-color: #aebf98;
+  mask: var(--lotw-icon) center / contain no-repeat;
+  -webkit-mask: var(--lotw-icon) center / contain no-repeat;
+  transition: background-color .2s;
+}
+
+.lotw-nav .lotw-useful-section a:hover::before {
+  background-color: #dce8ca;
+}
+
+/* =========================================
+   ANNEXES
+   ========================================= */
+
+/* Règlement */
+.lotw-useful-section a[href*="/t15-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/scroll-text.svg");
+}
+
+/* Chronologie */
+.lotw-useful-section a[href*="/t4-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clock.svg");
+}
+
+/* Environnement */
+.lotw-useful-section a[href*="/t5-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/trees.svg");
+}
+
+/* Loups */
+.lotw-useful-section a[href*="/t7-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/paw-print.svg");
+}
+
+/* Radioactivité */
+.lotw-useful-section a[href*="/t6-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/radiation.svg");
+}
+
+/* Santé et blessures */
+.lotw-useful-section a[href*="/t8-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/heart-pulse.svg");
+}
+
+/* Hiérarchie */
+.lotw-useful-section a[href*="/t9-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/crown.svg");
+}
+
+/* Proies et prédateurs */
+.lotw-useful-section a[href*="/t10-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/rabbit.svg");
+}
+
+/* Combats */
+.lotw-useful-section a[href*="/t11-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/swords.svg");
+}
+
+/* Expérience et niveaux */
+.lotw-useful-section a[href*="/t12-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/trending-up.svg");
+}
+
+/* Chasse */
+.lotw-useful-section a[href*="/t13-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/target.svg");
+}
+
+/* Missions, événements et intrigues */
+.lotw-useful-section a[href*="/t14-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/calendar-days.svg");
+}
+
+/* Exploration */
+.lotw-useful-section a[href*="/t21-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/compass.svg");
+}
+
+/* =========================================
+   GESTION
+   ========================================= */
+
+/* Effectifs */
+.lotw-useful-section a[href*="/t28-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/users.svg");
+}
+
+/* Présentation */
+.lotw-useful-section a[href*="/t17-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/file-user.svg");
+}
+
+/* Prédéfinis */
+.lotw-useful-section a[href*="/f77-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/contact.svg");
+}
+
+/* Fiche de liens */
+.lotw-useful-section a[href*="/t19-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/heart-handshake.svg");
+}
+
+/* Inventaire */
+.lotw-useful-section a[href*="/t20-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/backpack.svg");
+}
+
+/* Demandes administratives */
+.lotw-useful-section a[href*="/t38-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/clipboard-list.svg");
+}
+
+/* Boutique */
+.lotw-useful-section a[href*="/t31-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/shopping-basket.svg");
+}
+
+/* =========================================
+   SUIVI RP
+   ========================================= */
+
+/* Ajouter sa proie */
+.lotw-useful-section a[href*="/t37-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/paw-print.svg");
+}
+
+/* Blessures et maladies */
+.lotw-useful-section a[href*="/t33-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/bandage.svg");
+}
+
+/* Gain d'expérience */
+.lotw-useful-section a[href*="/t30-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/star.svg");
+}
+
+/* Trouvailles */
+.lotw-useful-section a[href*="/t23-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/gem.svg");
+}
+
+/* Missions */
+.lotw-useful-section a[href*="/t35-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/map.svg");
+}
+
+/* Archivage RP */
+.lotw-useful-section a[href*="/t42-"] {
+  --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/archive.svg");
+}
