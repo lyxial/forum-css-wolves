@@ -559,3 +559,28 @@ body:has(#lotw-global-banner) {
   background: #465346 !important;
   border-color: #92AD8C !important;
 }
+
+
+
+
+/* LOTW — Infobulles Switcheroo au-dessus */
+
+.lotw-switcheroo-row .switcheroo__popper {
+  position: absolute !important;
+  top: auto !important;
+  bottom: calc(100% + 10px) !important;
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+  width: max-content !important;
+  white-space: nowrap !important;
+  padding: 6px 10px !important;
+  border-radius: 5px !important;
+  z-index: 9999 !important;
+  pointer-events: none !important;
+}
+
+.lotw-switcheroo-row .switcheroo__popper::before,
+.lotw-switcheroo-row .switcheroo__popper::after {
+  display: none !important;
+}
