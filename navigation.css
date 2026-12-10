@@ -239,3 +239,112 @@
     display: none !important;
   }
 }
+
+
+/* =========================================
+   LOTW — LIENS UTILES PAR CATÉGORIES
+   ========================================= */
+
+.lotw-nav .lotw-useful[open] > .lotw-useful-panel {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  align-items: start;
+  gap: 20px;
+  width: 690px;
+  min-width: 0;
+  max-width: calc(100vw - 32px);
+  max-height: 75vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 20px;
+  top: calc(100% + 8px);
+  right: 0;
+  background: #202522;
+  border: 1px solid #384239;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .35);
+}
+
+/* Colonnes */
+
+.lotw-nav .lotw-useful-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.lotw-nav .lotw-useful-section + .lotw-useful-section {
+  padding-left: 16px;
+  border-left: 1px solid #384239;
+}
+
+/* Titres des catégories */
+
+.lotw-nav .lotw-useful-title {
+  color: #c5d3ae;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 8px 12px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #465044;
+}
+
+/* Liens */
+
+.lotw-nav .lotw-useful .lotw-useful-section a {
+  display: flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 6px 8px;
+  color: #e8ebe4;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: normal;
+  border-radius: 4px;
+  transition: background .2s, color .2s;
+}
+
+.lotw-nav .lotw-useful .lotw-useful-section a:hover {
+  background: #303a31;
+  color: #c5d3ae;
+}
+
+/* Adaptation tablette et mobile */
+
+@media (max-width: 1100px) {
+
+  .lotw-nav .lotw-useful[open] > .lotw-useful-panel {
+    width: 650px;
+    position: fixed;
+    top: 72px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+}
+
+@media (max-width: 760px) {
+
+  .lotw-nav .lotw-useful[open] > .lotw-useful-panel {
+    position: static;
+    transform: none;
+    grid-template-columns: 1fr;
+    width: 100%;
+    max-width: 100%;
+    max-height: 55vh;
+    gap: 18px;
+    padding: 14px;
+    margin-top: 8px;
+  }
+
+  .lotw-nav .lotw-useful-section + .lotw-useful-section {
+    padding-left: 0;
+    border-left: none;
+  }
+
+}
+
