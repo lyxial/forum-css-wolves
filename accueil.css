@@ -762,7 +762,6 @@ body .monomer-modal .monomer-close:hover {
 }
 
 
-/* LOTW — Masquer le lien Forum */
-#headerbar-top .lotw-nav > a:not(.lotw-brand)[href$="/forum"] {
+body #headerbar-top.lotw-enabled .lotw-nav > a.lotw-nav-forum {
     display: none !important;
 }
