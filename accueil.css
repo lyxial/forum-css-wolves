@@ -760,3 +760,9 @@ body .monomer-modal .monomer-close:hover {
     padding: 20px !important;
   }
 }
+
+
+/* LOTW — Masquer le lien Forum */
+#headerbar-top .lotw-nav > a:not(.lotw-brand)[href$="/forum"] {
+    display: none !important;
+}
