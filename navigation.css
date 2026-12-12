@@ -585,3 +585,43 @@ body#modernbb #page-header:has(#headerbar-top.w-toolbar) {
 #headerbar-top .lotw-useful-panel {
     z-index: 995 !important;
 }
+
+
+
+
+/* =========================================
+   LOTW — STYLE DES ICÔNES DE NAVIGATION
+   ========================================= */
+
+#headerbar-top .lotw-nav .lotw-nav-icon {
+    display: inline-block !important;
+    width: 14px !important;
+    height: 14px !important;
+    min-width: 14px !important;
+    flex-shrink: 0 !important;
+    margin-right: 6px !important;
+    vertical-align: middle !important;
+
+    fill: none !important;
+    stroke: #A6B99B !important;
+    stroke-width: 1.6 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+
+    transition: stroke 0.2s ease;
+}
+
+/* EFFET AU SURVOL */
+
+#headerbar-top .lotw-nav a:hover .lotw-nav-icon,
+#headerbar-top .lotw-nav summary:hover .lotw-nav-icon {
+    stroke: #C5D3AE !important;
+}
+
+/* ICÔNES DES MENUS DÉROULANTS */
+
+#headerbar-top .lotw-account-links .lotw-nav-icon {
+    width: 15px !important;
+    height: 15px !important;
+    margin-right: 8px !important;
+}
