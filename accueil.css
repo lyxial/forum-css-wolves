@@ -629,6 +629,12 @@ body .switcheroo__form-button {
 
 /* Supprimer le carré blanc au survol */
 
+/* LOTW — Masquer le Switcheroo hors accueil */
+
+body:not(:has(#lotw-accueil)) #switcheroo {
+    display: none !important;
+}
+
 body #switcheroo .switcheroo__squircle:hover,
 body #switcheroo .switcheroo__squircle--button:hover {
   background: #343E34 !important;
