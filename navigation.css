@@ -545,3 +545,43 @@
 .lotw-useful-section a[href*="/t42-"] {
   --lotw-icon: url("https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/archive.svg");
 }
+
+
+
+/* =========================================
+   LOTW — NAVIGATION FIXE AU DÉFILEMENT
+   ========================================= */
+
+body#modernbb #page-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 990 !important;
+    overflow: visible !important;
+    background: #171a17 !important;
+}
+
+/* Conservation de la navigation personnalisée */
+
+body#modernbb #headerbar-top.lotw-enabled,
+body#modernbb #headerbar-top.lotw-enabled.is-sticky {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    overflow: visible !important;
+}
+
+/* Compatibilité avec la toolbar Forumactif */
+
+body#modernbb #page-header:has(#headerbar-top.w-toolbar) {
+    top: 42px !important;
+}
+
+/* Menus déroulants */
+
+#headerbar-top .lotw-account-links,
+#headerbar-top .lotw-useful-panel {
+    z-index: 995 !important;
+}
