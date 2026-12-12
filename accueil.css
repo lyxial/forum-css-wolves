@@ -765,3 +765,48 @@ body .monomer-modal .monomer-close:hover {
 body #headerbar-top.lotw-enabled .lotw-nav > a.lotw-nav-forum {
     display: none !important;
 }
+
+
+
+
+/* =========================================
+   LOTW — SWITCHEROO UNIQUEMENT SUR L'ACCUEIL
+   ========================================= */
+
+body:not(:has(#lotw-accueil)) #switcheroo {
+    display: none !important;
+}
+
+
+/* =========================================
+   LOTW — CORRECTION DES MENUS DÉROULANTS
+   ========================================= */
+
+body#modernbb select,
+body#modernbb select option,
+body#modernbb select optgroup {
+    color: #C5D3AE !important;
+    -webkit-text-fill-color: #C5D3AE !important;
+    background-color: #202521 !important;
+    color-scheme: dark;
+}
+
+/* Bordures des menus déroulants */
+
+body#modernbb select {
+    border: 1px solid #465346 !important;
+    border-radius: 4px !important;
+    outline: none !important;
+}
+
+/* Survol et sélection */
+
+body#modernbb select:hover,
+body#modernbb select:focus {
+    border-color: #92AD8C !important;
+}
+
+body#modernbb select option:checked {
+    background-color: #343E34 !important;
+    color: #C5D3AE !important;
+}
