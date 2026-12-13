@@ -179,12 +179,16 @@ html body .lotw-v6-post .post-head .profile-icons li > span {
 }
 
 
-/* LOTW — Masquer les boutons J'aime */
+/* LOTW — Masquer définitivement le bouton cœur */
 
-html body .lotw-v6-post .rep-button,
-html body .lotw-v6-post .rep-button:hover,
-html body .lotw-v6-post .fa-like,
-html body .lotw-v6-post .fa-dislike,
-html body .lotw-v6-post .fa_like_div {
+html body .lotw-v6-post .profile-icons li:has(.ion-heart),
+html body .lotw-v6-post .profile-icons li:has(.ion-heart-outline),
+html body .lotw-v6-post .profile-icons li:has(.rep-button),
+html body .lotw-v6-post .profile-icons a:has(.ion-heart),
+html body .lotw-v6-post .profile-icons span:has(.ion-heart),
+html body .lotw-v6-post .profile-icons .ion-heart,
+html body .lotw-v6-post .profile-icons .ion-heart-outline,
+html body .lotw-v6-post .profile-icons .rep-button,
+html body .lotw-v6-post .profile-icons .fa-like {
   display: none !important;
 }
