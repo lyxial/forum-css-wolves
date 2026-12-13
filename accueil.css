@@ -816,3 +816,100 @@ body#modernbb select option:checked {
     background-color: #343E34 !important;
     color: #C5D3AE !important;
 }
+
+
+
+/* ==================================================
+   LOTW — INFOBULLES DES PARTENAIRES ET COUPS DE COEUR
+================================================== */
+
+/* Conteneurs des icônes */
+
+#lotw-accueil .lotw-partner-grid,
+#lotw-accueil :has(> .lotw-partner-grid) {
+    overflow: visible !important;
+}
+
+/* Liens avec infobulles */
+
+#lotw-accueil .lotw-partner-grid a,
+#lotw-accueil [data-lotw-tooltip] {
+    position: relative !important;
+    overflow: visible !important;
+}
+
+/* Infobulle principale */
+
+#lotw-accueil .lotw-partner-grid a[aria-label]::after,
+#lotw-accueil [data-lotw-tooltip]::after {
+    content: attr(aria-label);
+    position: absolute !important;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: max-content;
+    padding: 7px 12px;
+
+    background: #343E34 !important;
+    border: 1px solid #92AD8C;
+    border-radius: 5px;
+
+    color: #C5D3AE !important;
+    font: bold 10px/1.4 Verdana, Arial, sans-serif;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-align: center;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 9999;
+
+    transition: opacity .2s ease;
+}
+
+/* Texte personnalisé prioritaire */
+
+#lotw-accueil [data-lotw-tooltip]::after {
+    content: attr(data-lotw-tooltip);
+}
+
+/* Petite pointe */
+
+#lotw-accueil .lotw-partner-grid a[aria-label]::before,
+#lotw-accueil [data-lotw-tooltip]::before {
+    content: "";
+    position: absolute !important;
+    bottom: calc(100% + 4px);
+    left: 50%;
+
+    width: 7px;
+    height: 7px;
+
+    background: #343E34;
+    border-right: 1px solid #92AD8C;
+    border-bottom: 1px solid #92AD8C;
+
+    transform: translateX(-50%) rotate(45deg);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 10000;
+}
+
+/* Affichage au survol */
+
+#lotw-accueil .lotw-partner-grid a:hover,
+#lotw-accueil [data-lotw-tooltip]:hover {
+    z-index: 1000 !important;
+}
+
+#lotw-accueil .lotw-partner-grid a:hover::after,
+#lotw-accueil .lotw-partner-grid a:hover::before,
+#lotw-accueil [data-lotw-tooltip]:hover::after,
+#lotw-accueil [data-lotw-tooltip]:hover::before {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
