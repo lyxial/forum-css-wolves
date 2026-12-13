@@ -125,3 +125,20 @@ body .lotw-v6-quickreply input[type=submit]:hover,body .lotw-v6-quickreply butto
 #main-content .post .post-head .lotw-copy-post svg {width:14px!important;height:14px!important;flex:none;}
 #main-content .post .post-head .lotw-copy-post:hover {background:#465346;}
 #main-content .post .post-head .lotw-copy-post:focus-visible {outline:2px solid #92AD8C;outline-offset:2px;}
+
+
+
+/* LOTW — Survol des boutons d'action des messages */
+
+.lotw-v6-post .profile-icons li:hover,
+.lotw-v6-post .profile-icons a:hover,
+.lotw-v6-post .profile-icons button:hover,
+.lotw-v6-post .profile-icons .button:hover {
+  background: #414D3E !important;
+  background-color: #414D3E !important;
+  background-image: none !important;
+  color: #C5D3AE !important;
+  box-shadow: none !important;
+  border-radius: 4px !important;
+  transition: background-color .2s ease;
+}
