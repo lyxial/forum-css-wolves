@@ -128,17 +128,16 @@ body .lotw-v6-quickreply input[type=submit]:hover,body .lotw-v6-quickreply butto
 
 
 
-/* LOTW — Survol des boutons d'action des messages */
+/* LOTW — Boutons d'action des messages */
 
-.lotw-v6-post .profile-icons li:hover,
-.lotw-v6-post .profile-icons a:hover,
-.lotw-v6-post .profile-icons button:hover,
-.lotw-v6-post .profile-icons .button:hover {
-  background: #414D3E !important;
-  background-color: #414D3E !important;
+html body .post-head .profile-icons a:hover,
+html body .post-head .profile-icons span:hover,
+html body .post-head .profile-icons a.selected,
+html body .post-head .profile-icons span.selected {
+  background: #465346 !important;
+  background-color: #465346 !important;
   background-image: none !important;
   color: #C5D3AE !important;
-  box-shadow: none !important;
   border-radius: 4px !important;
-  transition: background-color .2s ease;
+  box-shadow: none !important;
 }
