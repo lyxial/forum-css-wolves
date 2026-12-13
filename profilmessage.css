@@ -177,3 +177,14 @@ html body .lotw-v6-post .post-head .profile-icons li > span {
   line-height: 1 !important;
   box-sizing: border-box !important;
 }
+
+
+/* LOTW — Masquer les boutons J'aime */
+
+html body .lotw-v6-post .rep-button,
+html body .lotw-v6-post .rep-button:hover,
+html body .lotw-v6-post .fa-like,
+html body .lotw-v6-post .fa-dislike,
+html body .lotw-v6-post .fa_like_div {
+  display: none !important;
+}
