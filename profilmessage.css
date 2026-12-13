@@ -141,3 +141,39 @@ html body .post-head .profile-icons span.selected {
   border-radius: 4px !important;
   box-shadow: none !important;
 }
+
+
+/* LOTW — Centrage vertical des boutons d'action */
+
+html body .lotw-v6-post .post-head {
+  align-items: center !important;
+}
+
+html body .lotw-v6-post .post-head .profile-icons {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  align-self: center !important;
+  gap: 4px;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+html body .lotw-v6-post .post-head .profile-icons li {
+  display: flex !important;
+  align-items: center !important;
+  margin: 0 !important;
+}
+
+html body .lotw-v6-post .post-head .profile-icons a,
+html body .lotw-v6-post .post-head .profile-icons li > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 30px !important;
+  height: 28px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
+}
