@@ -119,3 +119,77 @@ body .lotw-annonce.lotw-annonce .la-code .la-field {display:inline!important; fo
 body .lotw-annonce.lotw-annonce .la-form-head > span {color:#AAB5A7!important; font:inherit!important;}
 body .lotw-annonce.lotw-annonce .la-copy {flex:none!important; width:auto!important; height:auto!important; min-height:28px!important; text-transform:none!important; box-shadow:none!important;}
 body .lotw-annonce.lotw-annonce .la-note > span {color:#C5B184!important; font:inherit!important;}
+
+
+
+
+/* ==================================================
+   LOTW — CORRECTION DES IMAGES DES PREDEFINIS
+================================================== */
+
+body .lotw-presentation .lotw-presentation-wolf-image {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 265px;
+    overflow: hidden !important;
+    border-radius: 6px;
+}
+
+body .lotw-presentation .lotw-presentation-wolf-image img {
+    position: absolute !important;
+    inset: 0 !important;
+
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+
+    min-width: 100% !important;
+    min-height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: cover !important;
+    object-position: center center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+
+/* ==================================================
+   LOTW — CARACTERES SPECIAUX DANS LES RELATIONS
+================================================== */
+
+body .lotw-predef-relation-name,
+body .lotw-predef-relation-name a,
+body .lotw-predef-relation-description,
+body .lotw-predef-relation-description a,
+body .lotw-relations-character-name,
+body .lotw-relations-card-name,
+body .lotw-relations-card-name a,
+body .lotw-relations-card-description,
+body .lotw-relations-card-description a,
+body .lotw-relations-rp-item a {
+    font-family: "Noto Sans", "DejaVu Sans",
+                 "Segoe UI", Arial, sans-serif !important;
+
+    letter-spacing: normal !important;
+    font-kerning: normal !important;
+    font-feature-settings: "mark" 1, "mkmk" 1 !important;
+}
+
+
+/* ==================================================
+   ADAPTATION MOBILE
+================================================== */
+
+@media screen and (max-width: 500px) {
+
+    body .lotw-presentation .lotw-presentation-wolf-image {
+        height: 250px !important;
+        min-height: 250px !important;
+    }
+
+}
