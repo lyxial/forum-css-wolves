@@ -889,3 +889,15 @@ body.lotw-notifications-ready #fa_toolbar #notif_list li.see_all a {
         max-height: 55vh !important;
     }
 }
+
+
+/* LOTW — Suppression du décalage Forumactif */
+
+body#modernbb {
+    margin-top: 0 !important;
+}
+
+body#modernbb #page-header:has(#headerbar-top.w-toolbar) {
+    top: 0 !important;
+    margin-top: 0 !important;
+}
