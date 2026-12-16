@@ -889,16 +889,3 @@ body.lotw-notifications-ready #fa_toolbar #notif_list li.see_all a {
         max-height: 55vh !important;
     }
 }
-
-
-/* LOTW — Navigation collée en haut de l'écran */
-body #headerbar-top#headerbar-top.lotw-enabled {
-    position: fixed !important;
-    top: 0 !important;
-    left: 0 !important;
-    right: 0 !important;
-    margin-top: 0 !important;
-    width: 100% !important;
-    transform: none !important;
-    z-index: 99999 !important;
-}
