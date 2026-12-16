@@ -576,7 +576,7 @@ body#modernbb #headerbar-top.lotw-enabled.is-sticky {
 /* Compatibilité avec la toolbar Forumactif */
 
 body#modernbb #page-header:has(#headerbar-top.w-toolbar) {
-    top: 42px !important;
+    top: 0 !important;
 }
 
 /* Menus déroulants */
