@@ -523,3 +523,22 @@ body:has(#lotw-accueil) #main-content > .forabg.lotw-administration .lotw-subfor
   background: #303c30;
   color: #d6e2cb;
 }
+
+
+/* LOTW — Alignement des flèches du dernier message */
+
+body#modernbb .forums dd.lastpost {
+    position: relative !important;
+}
+
+body#modernbb .forums dd.lastpost > a.lotw-last-post-link {
+    position: absolute !important;
+    top: 50% !important;
+    right: 12px !important;
+    left: auto !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+    display: grid !important;
+    place-items: center !important;
+}
